@@ -3,49 +3,49 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ONI — colônia sustentável</title>
-<meta name="description" content="Passo a passo para uma colônia sustentável no Oxygen Not Included: fases, cálculos, receitas e erros comuns.">
-<meta name="theme-color" content="#0d2b33">
+<title>Guia dos Jogos — colônia, sobrevivência e legado</title>
+<meta name="description" content="Passo a passo de Oxygen Not Included, Project Zomboid, Civilization VI, The Sims 4 e Banished: fases, desafios e checklists.">
+<meta name="theme-color" content="#1b2436">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" href="./icon-192.png">
 <style>
 :root{
-  --bg:#f6f4ee; --bg2:#fffdf8; --ink:#12262b; --ink2:#4d666d; --line:#e0dcd0;
-  --brand:#0f6b6b; --brand2:#0a8f8f; --gold:#c98a2b; --rose:#a34b6b; --ok:#2f7a4f;
-  --shadow:0 1px 2px rgba(18,38,43,.06), 0 8px 24px rgba(18,38,43,.06);
+  --bg:#f7f5ef; --bg2:#fffdf8; --ink:#141f2b; --ink2:#54646f; --line:#e2ddd1;
+  --brand:#1b6b6b; --brand2:#0f9b8e; --gold:#c1892b; --rose:#a8455f; --ok:#2f7a4f;
+  --shadow:0 1px 2px rgba(20,31,43,.06), 0 8px 24px rgba(20,31,43,.06);
 }
 html[data-tema="dark"]{
-  --bg:#0c1417; --bg2:#131f23; --ink:#e8efec; --ink2:#9db3b5; --line:#22343a;
-  --brand:#3fb5ad; --brand2:#67d6cc; --gold:#e0a94a; --rose:#e08aa4; --ok:#5ec98a;
-  --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35);
+  --bg:#0b1218; --bg2:#121d25; --ink:#e9f0ee; --ink2:#9db0b7; --line:#22323c;
+  --brand:#45b8ac; --brand2:#6fdccd; --gold:#e0a94a; --rose:#e0899f; --ok:#5ec98a;
+  --shadow:0 1px 2px rgba(0,0,0,.45), 0 8px 24px rgba(0,0,0,.35);
 }
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;letter-spacing:-.2px}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:720px;margin:0 auto;padding:0 16px 110px}
+.wrap{max-width:740px;margin:0 auto;padding:0 16px 110px}
 header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.top-in{max-width:720px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:10px}
-.logo{width:34px;height:34px;border-radius:10px;background:linear-gradient(145deg,var(--brand),var(--brand2));color:#fff;display:grid;place-items:center;font-size:17px;font-weight:700;font-family:Georgia,serif}
-.brand b{display:block;font-family:Georgia,serif;font-size:17px;line-height:1.1}
-.brand small{color:var(--ink2);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+.top-in{max-width:740px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:10px}
+.logo{width:34px;height:34px;border-radius:10px;background:linear-gradient(145deg,#1b2436,#2f6f7a);color:#fff;display:grid;place-items:center;font-size:15px;font-weight:700;font-family:Georgia,serif}
+.brand b{display:block;font-family:Georgia,serif;font-size:16.5px;line-height:1.1}
+.brand small{color:var(--ink2);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase}
 .icon-btn{margin-left:auto;border:1px solid var(--line);background:var(--bg2);color:var(--ink);width:36px;height:36px;border-radius:10px;font-size:16px;cursor:pointer}
-.hero{background:linear-gradient(150deg,color-mix(in srgb,var(--brand) 14%, var(--bg2)),var(--bg2) 62%);border:1px solid var(--line);border-radius:20px;padding:22px;margin:18px 0;box-shadow:var(--shadow)}
+.hero{background:linear-gradient(150deg,color-mix(in srgb,var(--brand) 13%, var(--bg2)),var(--bg2) 62%);border:1px solid var(--line);border-radius:20px;padding:22px;margin:18px 0;box-shadow:var(--shadow)}
 .eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--brand);font-weight:700}
-.hero h1{margin:6px 0 8px;font-size:26px}
+.hero h1{margin:6px 0 8px;font-size:25px}
 .hero p{margin:0;color:var(--ink2);font-size:15px}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
 .stat{border:1px solid var(--line);border-radius:14px;padding:10px 12px;background:color-mix(in srgb,var(--bg2) 70%, transparent)}
-.stat b{display:block;font-family:Georgia,serif;font-size:20px}
-.stat span{font-size:11px;color:var(--ink2);letter-spacing:.05em;text-transform:uppercase}
+.stat b{display:block;font-family:Georgia,serif;font-size:19px}
+.stat span{font-size:10.5px;color:var(--ink2);letter-spacing:.05em;text-transform:uppercase}
 .sect{display:flex;align-items:baseline;justify-content:space-between;margin:22px 0 8px}
 .sect h2{margin:0;font-size:19px}
 .sect small{color:var(--ink2);font-size:12px}
 .card{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0;box-shadow:var(--shadow)}
-.fase{display:flex;gap:12px;align-items:flex-start}
-.fnum{flex:0 0 40px;height:40px;border-radius:12px;display:grid;place-items:center;color:#fff;font-weight:700;font-family:Georgia,serif;font-size:16px}
-.fase h3{margin:0;font-size:17px}
-.fase p{margin:2px 0 0;color:var(--ink2);font-size:14px}
+.jogo{display:flex;gap:13px;align-items:flex-start}
+.jico{flex:0 0 46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:21px;color:#fff}
+.jogo h3{margin:0;font-size:17px}
+.jogo p{margin:2px 0 0;color:var(--ink2);font-size:14px}
 .bar{height:6px;background:var(--line);border-radius:99px;overflow:hidden;margin-top:10px}
 .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--brand),var(--brand2));border-radius:99px;transition:width .25s}
 .meta{display:flex;justify-content:space-between;margin-top:6px;font-size:12px;color:var(--ink2)}
@@ -59,270 +59,566 @@ header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--b
 .chk.on .txt{color:var(--ink2);text-decoration:line-through}
 .txt{font-size:15px}
 .txt small{display:block;color:var(--ink2);font-size:13px;text-decoration:none;margin-top:2px}
-.callout{border-left:3px solid var(--brand);background:color-mix(in srgb,var(--brand) 8%, var(--bg2));border-radius:0 12px 12px 0;padding:12px 14px;margin:14px 0;font-size:14.5px;color:var(--ink)}
+.callout{border-left:3px solid var(--brand);background:color-mix(in srgb,var(--brand) 8%, var(--bg2));border-radius:0 12px 12px 0;padding:12px 14px;margin:14px 0;font-size:14.5px}
 .warn{border-left-color:var(--gold);background:color-mix(in srgb,var(--gold) 12%, var(--bg2))}
 .danger{border-left-color:var(--rose);background:color-mix(in srgb,var(--rose) 10%, var(--bg2))}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);padding:10px 15px;border-radius:12px;font-size:14.5px;font-weight:600;cursor:pointer;font-family:inherit}
 .btn.primary{background:var(--brand);border-color:var(--brand);color:#fff}
 .btn.ghost{background:transparent}
-.chip{display:inline-block;padding:5px 11px;border-radius:99px;background:color-mix(in srgb,var(--brand) 12%, var(--bg2));border:1px solid var(--line);font-size:13px;margin:4px 6px 0 0}
-table{width:100%;border-collapse:collapse;font-size:14px}
-td,th{padding:9px 6px;border-bottom:1px solid var(--line);text-align:left}
-th{font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink2)}
-td b{font-family:Georgia,serif}
+.chip{display:inline-block;padding:4px 10px;border-radius:99px;background:color-mix(in srgb,var(--brand) 12%, var(--bg2));border:1px solid var(--line);font-size:12.5px;margin:4px 6px 0 0}
 .slider{width:100%;accent-color:var(--brand)}
 .big{font-family:Georgia,serif;font-size:30px}
-ol.steps{padding-left:20px;margin:8px 0}
-ol.steps li{margin:8px 0;font-size:15px}
 .kv{display:grid;grid-template-columns:1fr auto;gap:4px 10px;font-size:14.5px;margin-top:8px}
 .kv span:nth-child(2){font-weight:700;font-variant-numeric:tabular-nums}
+.sec-card{background:var(--bg2);border:1px solid var(--line);border-radius:16px;margin:10px 0;overflow:hidden;box-shadow:var(--shadow)}
+.sec-head{padding:14px 16px;display:flex;gap:12px;align-items:flex-start;cursor:pointer}
+.sec-num{flex:0 0 30px;height:30px;border-radius:9px;display:grid;place-items:center;color:#fff;font-weight:700;font-size:13.5px;font-family:Georgia,serif}
+.sec-head h3{margin:0;font-size:16px}
+.sec-head p{margin:2px 0 0;color:var(--ink2);font-size:13.5px}
+.sec-body{padding:0 16px 12px;display:none}
+.sec-card.open .sec-body{display:block}
+.sec-card.open .sec-head{padding-bottom:6px}
+.chev{margin-left:auto;color:var(--ink2);font-size:13px;transition:transform .2s}
+.sec-card.open .chev{transform:rotate(180deg)}
+input.busca{width:100%;border:1px solid var(--line);background:var(--bg2);color:var(--ink);border-radius:14px;padding:13px 16px;font-size:15px;font-family:inherit}
 nav.bottom{position:fixed;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--bg) 92%, transparent);backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom));z-index:30}
-.nav-in{max-width:720px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr)}
+.nav-in{max-width:740px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr)}
 .nav-in a{display:grid;place-items:center;gap:2px;padding:6px 2px;border-radius:12px;font-size:11px;color:var(--ink2)}
 .nav-in a.on{background:color-mix(in srgb,var(--brand) 14%, transparent);color:var(--brand);font-weight:700}
 .nav-in i{font-style:normal;font-size:17px}
 .footer{text-align:center;color:var(--ink2);font-size:12.5px;margin:26px 0 10px}
 .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:80px;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:99px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:50}
 .toast.on{opacity:1}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:4px 0 2px;margin-top:8px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{white-space:nowrap;border:1px solid var(--line);background:var(--bg2);color:var(--ink2);padding:8px 13px;border-radius:99px;font-size:13px;font-family:inherit;cursor:pointer}
+.tabs button.on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
 </style>
 </head>
 <body>
 <header class="top">
   <div class="top-in">
-    <div class="logo">ONI</div>
-    <div class="brand"><b>Colônia Sustentável</b><small>guia passo a passo</small></div>
+    <div class="logo">GJ</div>
+    <div class="brand"><b>Guia dos Jogos</b><small>5 jogos · passo a passo</small></div>
     <button class="icon-btn" id="tema" aria-label="Alternar tema">◐</button>
   </div>
 </header>
 <main class="wrap" id="app"></main>
 <nav class="bottom">
   <div class="nav-in">
-    <a href="#/" data-rota="home"><i>🚀</i>Fases</a>
+    <a href="#/" data-rota="home"><i>🎮</i>Jogos</a>
+    <a href="#/busca" data-rota="busca"><i>🔎</i>Buscar</a>
     <a href="#/calc" data-rota="calc"><i>🧮</i>Contas</a>
-    <a href="#/receitas" data-rota="receitas"><i>🛠️</i>Receitas</a>
-    <a href="#/erros" data-rota="erros"><i>⚠️</i>Erros</a>
-    <a href="#/glossario" data-rota="glossario"><i>📖</i>Termos</a>
+    <a href="#/progresso" data-rota="progresso"><i>📊</i>Progresso</a>
   </div>
 </nav>
 <div class="toast" id="toast"></div>
 
 <script>
-/* ================= dados ================= */
-const FASES = [
-  {
-    id:"f1", n:"1", cor:"#2f7a4f", titulo:"Sobreviver os primeiros 10 ciclos",
-    quando:"Ciclos 1 a 10", resumo:"Montar o básico: cama, banheiro, comida guardada e oxigênio. Não escave demais.",
-    itens:[
-      ["Escolha 3 duplicantes (no máximo)", "Evite traços como Narcoléptico e Anêmico. Três é o número seguro: cada um consome 100 g/s de oxigênio e 1.000 kcal por ciclo."],
-      ["Escave só a área inicial", "Abra a areia e a terra ao redor, deixando o chão plano. Não abra biomas com vapor, água quente ou slime: é assim que a base esquenta e adoece."],
-      ["Construa 3 camas num quarto fechado", "Quarto = Barracks (dormitório). Dá moral e evita estresse de dormir no chão."],
-      ["Latrina + pia fora do quarto", "Outhouse e Wash Basin. A pia precisa estar no caminho de saída do banheiro para o duplicante usar."],
-      ["Caixa de ração perto da mesa", "Ration Box na sala de refeição. Comida largada no chão estraga e atrai germes."],
-      ["Difusor de oxigênio + gerador manual", "Oxygen Diffuser (550 g/s de algas → 500 g/s de O2) ligado a um gerador manual e uma bateria pequena."],
-      ["Pesquise na ordem: Farming, Sanitation, Power", "Farming libera a fazenda; Sanitation libera encanamento; Power libera bateria inteligente."],
-      ["Salve o jogo antes de escavar áreas grandes", "Escavar sem plano é o erro número 1 de quem perde a colônia no ciclo 30."]
-    ]
-  },
-  {
-    id:"f2", n:"2", cor:"#0f6b6b", titulo:"Comida e banheiro funcionando",
-    quando:"Ciclos 10 a 30", resumo:"Parar de depender da comida selvagem e fechar o ciclo do banheiro.",
-    itens:[
-      ["Plante 5 mealwood por duplicante", "Cada mealwood dá 600 kcal a cada 3 ciclos (200 kcal/ciclo). Um duplicante come 1.000 kcal/ciclo: 5 plantas por cabeça."],
-      ["Use Farm Tile com areia ou terra", "E depois fertilizante (Fertilizer). Sem cuidado, a planta para de crescer."],
-      ["Feche o ciclo do banheiro", "Lavatory → água poluída → Water Sieve (peneira) → água limpa → volta para o banheiro. Um loop fechado não gasta água nova, só areia na peneira."],
-      ["Construa um reservatório de água poluída", "Liquid Reservoir antes da peneira: segura o fluxo e evita entupir o cano."],
-      ["Faça a sala de refeição (Mess Hall)", "Mesa + caixa de ração no mesmo cômodo: bônus de moral grande e barato."],
-      ["Bateria inteligente + automação", "Smart Battery com fio de automação desliga o gerador quando cheio. Economiza combustível desde o começo."],
-      ["Comece a isolar o que esquenta", "Máquinas de calor longe da fazenda. Mealwood morre acima de 30 °C — calor mata mais que fome."],
-      ["Não passe de 5 duplicantes ainda", "Só aceite novo duplicante quando oxigênio, comida e água estiverem garantidos."]
-    ]
-  },
-  {
-    id:"f3", n:"3", cor:"#1f4b6e", titulo:"SPOM: oxigênio que se paga",
-    quando:"Ciclos 30 a 60", resumo:"Trocar algas (finitas) por eletrólise: oxigênio e hidrogênio ao mesmo tempo.",
-    itens:[
-      ["Pesquise Gas Piping, Filtration e Insulation", "Sem isso não dá para separar os gases nem isolar a sala."],
-      ["Reserve uma sala vedada para o eletrolisador", "Eletrolisador: 1.000 g/s de água → 888 g/s de O2 + 112 g/s de H2. Um só sustenta até 8 duplicantes."],
-      ["Duas bombas de gás embaixo (oxigênio) e uma em cima (hidrogênio)", "O hidrogênio é mais leve e sobe. Essa separação por altura é o segredo do SPOM."],
-      ["Filtro de gás na saída do hidrogênio", "Garante que nenhum O2 vá para o gerador de hidrogênio (e vice-versa)."],
-      ["Gerador de hidrogênio fechado na sala", "Ele queima o H2 produzido e devolve parte da energia do eletrolisador."],
-      ["Calcule a água antes de ligar", "Consumo: ~75 kg de água por duplicante por ciclo. Se não houver fonte, o SPOM vira problema."],
-      ["Ligue os dutos de O2 na base toda", "Vent (saída de gás) no alto dos cômodos: o oxigênio desce e empurra o CO2 para baixo."]
-    ]
-  },
-  {
-    id:"f4", n:"4", cor:"#8a5a1f", titulo:"Calor sob controle",
-    quando:"Ciclos 60 a 100", resumo:"O jogo vira gerenciamento de temperatura. Sem resfriamento, a base morre devagar.",
-    itens:[
-      ["Isole a fazenda com tiles isolantes", "Igneous rock (rocha ígnea) é o isolante barato e abundante. Ceramic é o melhor, mas caro."],
-      ["Monte o loop de resfriamento", "Aquatuner (1.200 W) + Steam Turbine (850 W) com água poluída circulando: o aquatuner esfria o líquido e a turbina devolve energia."],
-      ["Coloque o aquatuner fora da base", "Ele esquenta muito. Deixe numa sala própria com a turbina em cima, banhada em vapor."],
-      ["Resfrie o ar por dutos", "Passe dutos de líquido gelado atrás dos tiles da fazenda e dos cômodos críticos."],
-      ["Trajes (Atmo Suits) para zonas quentes", "Exosuit Forge + docks. Permite minerar áreas a 60 °C sem cozinhar ninguém."],
-      ["Troque o carvão por gás natural", "Geyser de gás natural + gerador: energia limpa e calor concentrado num lugar só."]
-    ]
-  },
-  {
-    id:"f5", n:"5", cor:"#5a3f7a", titulo:"Água e energia renováveis",
-    quando:"Ciclos 100 a 200", resumo:"Sair dos recursos finitos: geyser, solar, automação.",
-    itens:[
-      ["Encontre um geyser de água ou vapor", "Cool Steam Vent dá vapor a 110 °C: condense com turbina a vapor e vire água. É a fonte que nunca acaba."],
-      ["Guarde água em reservatórios grandes", "Reservatório cheio = folga para secas e para o SPOM."],
-      ["Painéis solares + banco de baterias", "Energia sem calor dentro da base. Precisa de luz do espaço: escave até a superfície."],
-      ["Automação de verdade", "Sensores de pressão de gás, temperatura e nível de líquido. A base passa a se ligar e desligar sozinha."],
-      ["Rancho de hatches (opcional)", "Hatches comem minerais e produzem carvão: carvão passa a ser renovável."],
-      ["Refinaria de metal com loop de líquido", "Resfrie a refinaria com o mesmo loop do aquatuner, senão ela derrete a vizinhança."],
-      ["Plástico e petróleo", "Poço de petróleo + refinaria: plástico para tubos e foguetes."]
-    ]
-  },
-  {
-    id:"f6", n:"6", cor:"#a34b6b", titulo:"Colônia que se mantém sozinha",
-    quando:"Ciclo 200+", resumo:"Nada de recurso finito na base. Tudo circula.",
-    itens:[
-      ["Oxigênio vem de eletrólise", "Não de algas. Algas acabam; água de geyser não."],
-      ["Comida vem de fazenda", "Plantação estável com temperatura controlada, não de comida selvagem."],
-      ["Água fecha o ciclo", "Banheiro com peneira, água de geyser repondo o que evapora e o que vira oxigênio."],
-      ["Energia sem combustível fóssil", "Solar, hidrogênio e gás natural de geyser."],
-      ["Dejetos viram recurso", "Água poluída → peneira → água. CO2 → skimmer → água poluída. Nada é lixo."],
-      ["Temperatura estável sem microgerenciar", "Loop de resfriamento com sensor ligando o aquatuner só quando precisa."],
-      ["Moral alta e estresse baixo", "Great Hall, banheiro privado, dormitório, decoração. Duplicante estressado quebra a base."],
-      ["Automação cobre as falhas", "Bateria inteligente, sensores e portas: a colônia aguenta você ficar 20 ciclos sem olhar."]
-    ]
-  }
-];
+const GAMES = [];
+GAMES.push({
+  id:"oni", nome:"Oxygen Not Included", sub:"colônia que se sustenta sozinha", emoji:"🚀", cor:"#0f6b6b", tag:"Simulação",
+  intro:"Do ciclo 1 ao 200 sem morrer de calor. Seis fases em ordem, mais as cinco construções que resolvem a base.",
+  secoes:[
+    {id:"f1", titulo:"Sobreviver os primeiros 10 ciclos", resumo:"Cama, banheiro, comida guardada e oxigênio. Não escave demais.", itens:[
+      ["Escolha 3 duplicantes (no máximo)","Evite traços como Narcoléptico e Anêmico. Cada um consome 100 g/s de O2 e 1.000 kcal por ciclo."],
+      ["Escave só a área inicial","Abra areia e terra ao redor. Não abra biomas com vapor, água quente ou slime."],
+      ["Construa 3 camas num quarto fechado","Barracks dá moral e evita estresse de dormir no chão."],
+      ["Latrina + pia fora do quarto","Outhouse e Wash Basin. A pia no caminho de saída do banheiro."],
+      ["Caixa de ração perto da mesa","Ration Box na sala de refeição: comida no chão estraga e atrai germes."],
+      ["Difusor de oxigênio + gerador manual","Difusor: 550 g/s de algas → 500 g/s de O2. Ligue num gerador manual com bateria pequena."],
+      ["Pesquise: Farming, Sanitation, Power","Farming libera fazenda, Sanitation o encanamento, Power a bateria inteligente."],
+      ["Salve antes de escavar áreas grandes","Escavar sem plano é o erro número 1 de quem perde a colônia no ciclo 30."]
+    ]},
+    {id:"f2", titulo:"Comida e banheiro funcionando", resumo:"Parar de depender da comida selvagem e fechar o ciclo do banheiro.", itens:[
+      ["Plante 5 mealwood por duplicante","Mealwood dá 600 kcal a cada 3 ciclos (200 kcal/ciclo). Duplicante come 1.000 kcal/ciclo."],
+      ["Use Farm Tile com areia ou terra","Depois fertilizante. Sem cuidado, a planta para de crescer."],
+      ["Feche o ciclo do banheiro","Lavatory → água poluída → Water Sieve → água limpa → volta. Só gasta areia."],
+      ["Reservatório de água poluída antes da peneira","Segura o fluxo e evita entupir o cano."],
+      ["Faça a sala de refeição (Mess Hall)","Mesa + caixa de ração no mesmo cômodo: bônus de moral barato."],
+      ["Bateria inteligente + automação","Smart Battery desliga o gerador quando cheio."],
+      ["Isole o que esquenta","Máquinas longe da fazenda. Mealwood morre acima de 30 °C."],
+      ["Não passe de 5 duplicantes ainda","Só aceite novo duplicante com O2, comida e água garantidos."]
+    ]},
+    {id:"f3", titulo:"SPOM: oxigênio que se paga", resumo:"Trocar algas (finitas) por eletrólise: O2 e hidrogênio ao mesmo tempo.", itens:[
+      ["Pesquise Gas Piping, Filtration e Insulation","Sem isso não dá para separar gases nem isolar a sala."],
+      ["Sala vedada para o eletrolisador","1.000 g/s de água → 888 g/s de O2 + 112 g/s de H2. Sustenta até 8 duplicantes."],
+      ["Duas bombas embaixo (O2) e uma no teto (H2)","O hidrogênio é mais leve e sobe: separação por altura é o segredo."],
+      ["Filtro de gás na linha do hidrogênio","Garante que nenhum O2 vá para o gerador de hidrogênio."],
+      ["Gerador de hidrogênio dentro da sala","Queima o H2 produzido e devolve parte da energia."],
+      ["Calcule a água antes de ligar","~75 kg de água por duplicante por ciclo. Sem fonte, o SPOM vira problema."],
+      ["Saídas de O2 no alto dos cômodos","O oxigênio desce e empurra o CO2 para baixo."]
+    ]},
+    {id:"f4", titulo:"Calor sob controle", resumo:"O jogo vira gerenciamento de temperatura. Sem resfriar, a base morre devagar.", itens:[
+      ["Isole a fazenda com tiles isolantes","Rocha ígnea é o isolante barato. Cerâmica é o melhor, mas caro."],
+      ["Monte o loop de resfriamento","Aquatuner (1.200 W) + Steam Turbine (850 W) com água poluída circulando."],
+      ["Aquatuner fora da base","Ele esquenta muito: sala própria com a turbina em cima, no vapor."],
+      ["Resfrie o ar por dutos","Dutos de líquido gelado atrás dos tiles da fazenda e dos cômodos críticos."],
+      ["Trajes (Atmo Suits) para zonas quentes","Exosuit Forge + docks para minerar áreas a 60 °C."],
+      ["Troque o carvão por gás natural","Geyser de gás natural + gerador: energia limpa e calor concentrado."]
+    ]},
+    {id:"f5", titulo:"Água e energia renováveis", resumo:"Sair dos recursos finitos: geyser, solar, automação.", itens:[
+      ["Encontre um geyser de água ou vapor","Cool Steam Vent dá vapor a 110 °C: condense com turbina e vire água infinita."],
+      ["Guarde água em reservatórios grandes","Folga para secas e para o SPOM."],
+      ["Painéis solares + banco de baterias","Energia sem calor dentro da base. Precisa escavar até a superfície."],
+      ["Automação de verdade","Sensores de pressão, temperatura e nível de líquido."],
+      ["Rancho de hatches (opcional)","Hatches comem minerais e produzem carvão: carvão renovável."],
+      ["Refinaria com loop de líquido","Resfrie com o mesmo loop do aquatuner ou ela derrete a vizinhança."]
+    ]},
+    {id:"f6", titulo:"Colônia que se mantém sozinha", resumo:"Nada de recurso finito na base. Tudo circula.", itens:[
+      ["Oxigênio vem de eletrólise","Não de algas: algas acabam, água de geyser não."],
+      ["Comida vem de fazenda","Plantação estável com temperatura controlada."],
+      ["Água fecha o ciclo","Banheiro com peneira e geyser repondo o que evapora e o que vira O2."],
+      ["Energia sem combustível fóssil","Solar, hidrogênio e gás natural de geyser."],
+      ["Dejetos viram recurso","Água poluída → peneira → água. CO2 → skimmer → água poluída."],
+      ["Temperatura estável sem microgerenciar","Sensor liga o aquatuner só quando precisa."],
+      ["Moral alta e estresse baixo","Great Hall, banheiro, dormitório, decoração."],
+      ["Aguenta 20 ciclos sozinha","Sair e voltar sem a base quebrar: esse é o teste final."]
+    ]},
+    {id:"r-spom", titulo:"Receita: SPOM", resumo:"Sala vedada, 2 bombas de O2 embaixo, 1 de H2 no teto, gerador de hidrogênio.", itens:[
+      ["Sala de 4 de altura por 8 de largura, longe da fazenda","Ela esquenta: deixe afastada dos cômodos frios."],
+      ["Vede tudo com tiles e uma porta","Nada de fresta: gás vazando estraga a proporção."],
+      ["Eletrolisador no chão, no centro","É a única máquina de gás da sala."],
+      ["2 bombas de gás nos tiles do chão","Lado a lado com o eletrolisador."],
+      ["1 bomba de gás no tile mais alto do teto","O hidrogênio sobe e fica separado sozinho."],
+      ["Bombas de baixo nos dutos de O2 da base","Com saídas (vents) no alto dos cômodos."],
+      ["Bomba do teto → filtro de gás → gerador de H2","Gerador dentro da sala, ligado à rede."],
+      ["Água: 1.000 g/s constantes","Bomba ou reservatório com entrada contínua."],
+      ["Deixe uma saída de alívio","Se o duto entupir, o eletrolisador para e a base fica sem O2."]
+    ]},
+    {id:"r-banheiro", titulo:"Receita: banheiro em loop fechado", resumo:"Lavatory, pia, reservatório de água poluída, peneira e reservatório de água limpa.", itens:[
+      ["Pesquise Plumbing e Sanitation","Sem isso não há lavatório nem peneira."],
+      ["Monte o Washroom com 1 Lavatory e 1 Wash Basin","A pia na saída do banheiro."],
+      ["Saída do banheiro → reservatório de água poluída","Liquid Reservoir segura o fluxo."],
+      ["Reservatório → Water Sieve (com areia)","A peneira limpa 5 kg/s."],
+      ["Peneira → reservatório de água limpa → banheiro","Fecha o ciclo."],
+      ["Filtro de líquido só na sobra","Para não devolver água suja por engano."],
+      ["Tenha estoque de areia","A peneira consome areia: sem ela o loop para."]
+    ]},
+    {id:"r-frio", titulo:"Receita: loop de resfriamento", resumo:"Aquatuner + turbina a vapor. O coração de qualquer base depois do ciclo 100.", itens:[
+      ["Pesquise Temperature Management e HVAC","Libera aquatuner, turbina e dutos."],
+      ["Sala fechada fora da base para o aquatuner","Ele produz muito calor."],
+      ["Turbina em cima, na mesma sala, com vapor","Ela absorve o vapor e devolve água e energia."],
+      ["Encha o loop com água poluída","Aguenta mais frio sem congelar."],
+      ["Passe o loop atrás da fazenda e dos cômodos críticos","Resfria por radiação dos tiles."],
+      ["Sensor de temperatura no líquido","Liga o aquatuner só quando a água volta quente."],
+      ["Ligue a turbina na rede com bateria inteligente","Ela devolve parte da energia gasta."]
+    ]},
+    {id:"r-energia", titulo:"Receita: rede de energia sem desperdício", resumo:"Bateria inteligente, fios separados por consumo, gerador desligando sozinho.", itens:[
+      ["Separe rede pesada (aquatuner, refinaria) da leve","Evita sobrecarga e queima de fio."],
+      ["Fio grosso na pesada e transformador para a leve","Heavi-Watt + transformador."],
+      ["Smart Battery com automação no gerador","Desliga em 90%, liga em 30%."],
+      ["Geradores longe da fazenda","Calor de graça não é bom aqui."],
+      ["Anote o consumo de cada máquina","O painel mostra os watts: some antes de ligar tudo."]
+    ]},
+    {id:"r-comida", titulo:"Receita: fazenda que não passa fome", resumo:"Mealwood no começo, bristle blossom depois. Conta simples e estoque com folga.", itens:[
+      ["5 mealwood por duplicante","600 kcal a cada 3 ciclos contra 1.000 kcal/ciclo de consumo."],
+      ["4 bristle blossom por duplicante depois","1.600 kcal a cada 6 ciclos, mas gasta água e precisa de luz."],
+      ["Farm Tile + temperatura abaixo de 30 °C","Calor é a causa número 1 de plantação parada."],
+      ["Cozinheiro para refeições melhores","Mais moral e comida que dura mais."],
+      ["Guarde em CO2 ou geladeira","Comida estraga ao ar livre."],
+      ["Nunca deixe estoque abaixo de 10 ciclos","Fome chega rápido quando a colônia cresce."]
+    ]}
+  ],
+  dicas:[
+    ["Duplicante demais","Cada um custa 100 g/s de O2, 1.000 kcal e água. Só aceite com a base pronta."],
+    ["Escavar tudo cedo","Abrir biomas quentes e com slime traz calor e germes."],
+    ["Depender de algas e carvão","São finitos: servem para começar, não para 200 ciclos."],
+    ["Ignorar o calor","Máquina esquenta, plantação morre, duplicante passa mal."],
+    ["Deixar CO2 acumular","CO2 desce e sufoca. Poço, skimmer ou planta."],
+    ["Banheiro sem peneira","Água poluída vira esgoto e germes."],
+    ["Gerador ligado direto na bateria","Sem Smart Battery, queima combustível sem parar."],
+    ["Duto entupido","Gás sem saída trava o fluxo e a máquina desliga. Sempre deixe alívio."],
+    ["Esquecer a pia","Sem lavar as mãos, os germes vão para a comida."],
+    ["Construir sem espaço para dutos","Deixe corredores de 2 tiles."],
+    ["Moral baixa","Duplicante estressado vomita, quebra máquina e briga."],
+    ["Salvar só no fim","Salve antes de cada escavação grande."]
+  ],
+  termos:[
+    ["Duplicante","O bonequinho. Consome 100 g/s de O2 e 1.000 kcal por ciclo."],
+    ["Ciclo","Um dia do jogo = 600 segundos na velocidade normal."],
+    ["SPOM","Sistema de eletrólise: eletrolisador + bombas + gerador de hidrogênio."],
+    ["Eletrolisador","1.000 g/s de água → 888 g/s de O2 + 112 g/s de H2."],
+    ["Water Sieve","Peneira: 5 kg/s de água poluída + areia → 5 kg/s de água limpa."],
+    ["Carbon Skimmer","Usa água para tirar CO2 do ar e devolve água poluída."],
+    ["Aquatuner","Resfria o líquido em ~14 °C. Gasta 1.200 W e esquenta muito."],
+    ["Steam Turbine","Absorve vapor, gera energia e devolve água."],
+    ["Smart Battery","Bateria que liga e desliga o gerador sozinha."],
+    ["Atmo Suit","Traje para trabalhar em zona quente ou sem ar."],
+    ["Geyser","Fonte infinita de água, vapor ou gás."],
+    ["Mealwood","Planta inicial: 600 kcal a cada 3 ciclos."],
+    ["Bristle Blossom","1.600 kcal a cada 6 ciclos, precisa de luz e água."],
+    ["Hatch","Criatura que come minerais e produz carvão."],
+    ["Moral","Quanto o duplicante aguenta de habilidade."],
+    ["Estresse","Acima de 100% o duplicante surta."],
+    ["Abissalita","Pedra que bloqueia calor: não escave sem necessidade."]
+  ]
+});
 
-const SUSTENTAVEL = [
-  ["Oxigênio de eletrolisador", "Sua base produz O2 a partir de água, não de algas."],
-  ["Água renovável", "Tem geyser (ou outra fonte infinita) ligado à base."],
-  ["Comida de fazenda", "Nenhum duplicante depende de comida selvagem."],
-  ["Banheiro em loop fechado", "Água poluída é filtrada e volta; nada é descartado."],
-  ["Temperatura controlada", "Fazenda e dormitórios abaixo de 30 °C o tempo todo."],
-  ["Energia renovável", "Solar, hidrogênio ou geyser — sem depender de carvão."],
-  ["CO2 tratado", "Skimmer, planta ou poço: o gás não acumula nos cômodos."],
-  ["Estoque com folga", "Pelo menos 10 ciclos de comida e água guardados."],
-  ["Moral estável", "Média de moral acima do necessário para as habilidades usadas."],
-  ["Aguenta 20 ciclos sozinha", "Você pode sair e voltar sem a base quebrar."]
-];
+GAMES.push({
+  id:"zomboid", nome:"Project Zomboid", sub:"sobreviver ao primeiro mês", emoji:"🧟", cor:"#7a2f2f", tag:"Sobrevivência",
+  intro:"O jogo não se ganha: se sobrevive. Estas são as decisões que separam quem morre na primeira noite de quem chega ao inverno.",
+  secoes:[
+    {id:"z1", titulo:"Personagem e primeiras horas", resumo:"A escolha de profissão e traços define o resto da run.", itens:[
+      ["Profissão: Bombeiro, Policial ou Veterano","Dão força e armas. Evite profissões que só ajudam em coisa específica."],
+      ["Traços positivos: Strong, Athletic, Fast Learner","Força carrega mais e bate melhor; Athletic corre mais sem cansar."],
+      ["Traços negativos baratos: Smoker, Weak Stomach, Slow Healer","Dão pontos sem atrapalhar muito. Evite Sunday Driver e Deaf."],
+      ["Não corra no começo","Correr faz barulho e atrai tudo num raio grande. Ande."],
+      ["Feche cortinas e apague luzes","Zumbi vê luz acesa e ouve TV. Casa escura é casa segura."],
+      ["Pegue mochila e arma branca","Machado, faca de cozinha ou pé de cabra. Sem arma, fuja."],
+      ["Beba água da pia enquanto funciona","A água da cidade acaba em poucos dias. Encha garrafas e panelas."]
+    ]},
+    {id:"z2", titulo:"Base segura", resumo:"Casa cercada, duas saídas e janela com corda: nunca fique encurralada.", itens:[
+      ["Escolha casa de 2 andares","Segundo andar é refúgio: zumbi não sobe sem escada quebrada."],
+      ["Barrique janelas com tábuas","Carpintaria nível 2 já ajuda muito."],
+      ["Cerca o quintal com cerca de madeira","Cerca alta segura horda e dá tempo de reagir."],
+      ["Deixe 2 saídas","Uma porta principal e uma corda (sheet rope) numa janela do andar de cima."],
+      ["Faça caixa d'água e barril de chuva","Sem água da rua, chuva é a fonte."],
+      ["Guarde comida em prateleira e geladeira","Rato e deterioração comem sua reserva."],
+      ["Tenha gerador + combustível","A energia cai junto com a água. Gerador salva a geladeira."]
+    ]},
+    {id:"z3", titulo:"Água, comida e inverno", resumo:"O inverno é a prova: água congelada, comida escassa, frio.", itens:[
+      ["Estoque 20+ garrafas de água","Encha tudo antes da água acabar."],
+      ["Plante sementes cedo","Fazenda no quintal protegido: repolho e batata rendem."],
+      ["Monte armadilhas para coelho e pássaro","Comida renovável sem gastar bala."],
+      ["Pesque se houver rio perto","Pesca rende muito e é silenciosa."],
+      ["Junte roupa de inverno antes do frio","Casaco, gorro e luvas: hipotermia mata em silêncio."],
+      ["Guarde lenha e acenda lareira","Frio derruba a temperatura do corpo rápido."],
+      ["Não coma comida estragada","Intoxicação alimentar no meio da horda é sentença de morte."]
+    ]},
+    {id:"z4", titulo:"Combate e hordas", resumo:"Bater não é sobre força, é sobre espaço e paciência.", itens:[
+      ["Lute sempre de costas para um espaço livre","Nunca deixe zumbi atrás de você."],
+      ["Use pé de cabra ou machado","Alcance e dano bons, durabilidade razoável."],
+      ["Bata um por vez, recuando","Correr entre golpes é o que cansa e mata."],
+      ["Atraia hordas com barulho para longe","Rádio, buzina ou alarme de carro puxam a horda para outro lugar."],
+      ["Nunca enfrente horda em espaço fechado","Corredor é armadilha: você não tem para onde recuar."],
+      ["Mordida é morte garantida","No modo padrão não existe cura: evite a qualquer custo."],
+      ["Trate ferimento na hora","Bandagem limpa, desinfetante e descanso."]
+    ]},
+    {id:"z5", titulo:"Habilidades e longo prazo", resumo:"Carpintaria, mecânica e culinária destravam a vida boa.", itens:[
+      ["Carpintaria 4 a 6","Cercas, escadas, móveis e barricadas melhores."],
+      ["Mecânica para consertar carro","Carro é mobilidade e baú gigante."],
+      ["Culinária para conservar comida","Prato pronto dura mais e dá moral."],
+      ["Leia livros de habilidade","Rende XP passivo e economiza tempo."],
+      ["Faça mapa mental da vizinhança","Saiba onde tem mercado, farmácia, posto e oficina."],
+      ["Prepare kit de emergência","Mochila com água, comida, bandagem e arma reserva perto da saída."]
+    ]},
+    {id:"z6", titulo:"Traços: os melhores e o que cada um faz", resumo:"O que cada traço positivo faz na prática e como usar a favor.", itens:[
+      ["Forte (Strong) — caro, mas resolve o começo","Mais dano no corpo a corpo e mais peso na mochila. Como usar: com machado ou pé de cabra você limpa casa sem gastar bala e ainda carrega o saque inteiro."],
+      ["Atlético (Athletic) — caro","Corre mais rápido e cansa menos. Como usar: é o traço que salva de horda. Você foge, e foge de novo, sem ficar sem fôlego."],
+      ["Em forma (Fit) — médio","Mais fôlego para luta longa e corrida curta. Como usar: bom para quem gosta de combate corpo a corpo."],
+      ["Aprendiz rápido (Fast Learner) — médio","Ganha XP mais rápido em tudo. Como usar: suba carpintaria e mecânica cedo; é o traço que mais rende no longo prazo."],
+      ["Audição apurada (Keen Hearing) — barato","Avisa zumbi vindo por trás, fora da tela. Como usar: indispensável para saquear casa fechada e andar em corredor."],
+      ["Destro (Dextrous) — barato","Transfere item entre mochilas muito mais rápido. Como usar: saque com zumbi perto; você não fica parada com a mochila aberta."],
+      ["Organizado (Organized) — médio","Mochilas e bolsas guardam mais. Como usar: base de estoque e viagem longa de saque."],
+      ["Olhos de gato (Cat's Eyes) — barato","Vê melhor no escuro sem lanterna. Como usar: andar à noite sem luz acesa, que é o que atrai zumbi."],
+      ["Pouco sono (Wakeful) — barato","Precisa dormir menos horas. Como usar: mais tempo de trabalho por dia e menos risco dormindo."],
+      ["Destemido (Brave / Desensitized) — médio","Sente menos pânico. Como usar: pânico reduz precisão e velocidade; com esse traço você luta melhor cercada."],
+      ["Sortudo (Lucky) — médio","Acha mais item raro em container. Como usar: saque de farmácia, armaria e garagem rende mais."]
+    ]},
+    {id:"z7", titulo:"Traços negativos: como lidar com cada um", resumo:"Os que dão pontos sem estragar a run — e o que fazer com o efeito deles.", itens:[
+      ["Fumante (Smoker) — fácil de lidar","Precisa de cigarro ou fica estressada. Como lidar: junte cigarros nos primeiros saques; tem cigarro em quase toda casa."],
+      ["Estômago fraco (Weak Stomach) — fácil","Comida estragada ou queimada dá intoxicação. Como lidar: só coma comida fresca, cozinhe e guarde na geladeira."],
+      ["Cura lenta (Slow Healer) — fácil","Ferimento demora mais para sarar. Como lidar: evite briga desnecessária e ande sempre com bandagem e desinfetante."],
+      ["Sede alta (High Thirst) — atenção","Bebe muito mais água. Como lidar: dobre o estoque de garrafas e monte barril de chuva cedo."],
+      ["Apetite grande (Hearty Appetite) — atenção","Come muito mais. Como lidar: plante cedo e guarde enlatado para emergência."],
+      ["Doente fácil (Prone to Illness) — atenção","Pega resfriado com facilidade. Como lidar: não durma molhada, troque de roupa na chuva, durma aquecida."],
+      ["Fraco (Weak) — ruim para combate","Menos dano e menos carga. Como lidar: jogue de furtiva: evite horda, use porta e cerca, fuja em vez de bater."],
+      ["Desastrado (Clumsy) — ruim","Faz barulho ao andar. Como lidar: evite área cheia de zumbi; prefira rua aberta a corredor."],
+      ["Pacifista (Pacifist) — ruim","Quase não ganha XP de arma. Como lidar: só aceite se for jogar de base e fuga, nunca de combate."],
+      ["Motorista de domingo (Sunday Driver) — ruim","Dirige devagar e faz barulho. Como lidar: use carro só para transporte de carga, nunca para fugir."],
+      ["Surdo (Deaf) — não recomendado","Não ouve zumbi chegando. Como lidar: se aceitar, ande olhando para trás e nunca entre em casa sem checar os cantos."]
+    ]},
+    {id:"z8", titulo:"Como lidar com cada situação", resumo:"O que fazer quando dá errado: mordida, horda, frio, noite, carro.", itens:[
+      ["Mordida ou laceração","Bandagem na hora, depois desinfetante. Mordida no modo padrão é infecção garantida: a partir daí é viver o que resta com calma, sem risco novo."],
+      ["Zumbi dentro de casa","Não lute no corredor. Saia pela janela ou porta dos fundos, faça barulho longe e volte depois de limpar a rua."],
+      ["Horda batendo na porta","Não abra. Suba, use a corda na janela e espere ela perder interesse. Barulho do outro lado da rua puxa a horda embora."],
+      ["Cercada na rua","Entre em casa, feche a porta, saia pela janela do fundo e ande em silêncio. Nunca corra em linha reta com horda atrás."],
+      ["Sede e fome apertando","Água primeiro: sede mata mais rápido. Pia, banheira e barril de chuva antes de qualquer saque."],
+      ["Frio e hipotermia","Roupa seca, casaco, gorro e lareira. Nunca durma molhada: resfriado vira pneumonia."],
+      ["Febre e resfriado","Durma, beba água, coma prato quente e tome remédio. Não saia de casa doente: velocidade cai."],
+      ["Ferida infeccionada","Desinfetante e bandagem limpa, todo dia. Sem tratamento a infecção se espalha e derruba a velocidade."],
+      ["Tédio, estresse e depressão","Leia livro, ouça rádio, coma prato cozido e durma em cama boa. Estresse baixa a precisão na hora errada."],
+      ["Carro não liga","Mecânica nível 2-3, chave na ignição, bateria e pneu. Sem habilidade, troque a bateria antes de tentar de novo."],
+      ["Noite sem luz","Lanterna atrai zumbi. Ande pelo escuro com Olhos de gato ou durma e trabalhe de dia."],
+      ["Corte profundo sem bandagem","Rasgue roupa em tiras (rip sheet) e improvise. Bandagem improvisada segura até você achar uma de verdade."]
+    ]},
+  ],
+  dicas:[
+    ["Correr sem motivo","Faz barulho e cansa: atrai mais zumbi do que salva."],
+    ["Dormir sem cortina","Zumbi vê você pela janela."],
+    ["Base com uma saída só","Se a porta cair, acabou."],
+    ["Guardar tudo no chão","Deterioração e ratos comem sua comida."],
+    ["Bater em horda aberta","Você cansa antes dela."],
+    ["Ignorar o frio","Hipotermia mata sem aviso."],
+    ["Usar arma de fogo cedo","O tiro atrai a cidade inteira."],
+    ["Não beber água","Sedenta reduz dano e velocidade."]
+  ],
+  termos:[
+    ["Sheet rope","Corda na janela: saída de emergência do andar de cima."],
+    ["Horda","Grupo grande de zumbis que se move junto."],
+    ["Meta events","Eventos de barulho (alarme, tiro) que puxam zumbis."],
+    ["Moodles","Ícones de fome, sede, cansaço e ferimento no canto da tela."],
+    ["Sandbox","Modo de jogo com regras ajustáveis: população, velocidade, água."]
+  ]
+});
 
-const RECEITAS = [
-  {
-    id:"spom", titulo:"SPOM (oxigênio + hidrogênio)", tempo:"~20 min de jogo", nivel:"Essencial",
-    resumo:"Sala vedada com eletrolisador, 2 bombas de O2 embaixo, 1 de H2 em cima e gerador de hidrogênio. Sustenta 8 duplicantes.",
-    passos:[
-      "Escolha uma sala de 4 tiles de altura por 8 de largura, longe da fazenda (ela esquenta).",
-      "Vede tudo com tiles e uma porta. Nada de fresta: gás vazando estraga a proporção.",
-      "Coloque o eletrolisador no chão, no centro.",
-      "Instale 2 bombas de gás nos dois tiles do chão, ao lado do eletrolisador.",
-      "Instale 1 bomba de gás no tile mais alto do teto (o hidrogênio sobe).",
-      "Ligue as bombas de baixo nos dutos de oxigênio da base, com saídas (vents) no alto dos cômodos.",
-      "Ligue a bomba do teto num filtro de gás e depois no gerador de hidrogênio, dentro da mesma sala.",
-      "Ligue a água: 1.000 g/s. Use uma bomba ou reserve um reservatório com entrada constante.",
-      "Confira a pressão: se o duto entupir, o eletrolisador para. Deixe uma saída extra de alívio."
-    ],
-    dica:"Regra de bolso: 1 eletrolisador = 8 duplicantes. Para 12 duplicantes, dois eletrolisadores (e o dobro de água)."
-  },
-  {
-    id:"banheiro", titulo:"Banheiro em loop fechado", tempo:"~10 min", nivel:"Essencial",
-    resumo:"Lavatory, pia, reservatório de água poluída, peneira e reservatório de água limpa. A água gira para sempre.",
-    passos:[
-      "Pesquise Plumbing e Sanitation.",
-      "Monte o banheiro (Washroom) com 1 Lavatory e 1 Wash Basin.",
-      "Saída do banheiro → reservatório de água poluída (Liquid Reservoir).",
-      "Reservatório → Water Sieve (peneira) com areia.",
-      "Peneira → reservatório de água limpa → entrada do banheiro.",
-      "Coloque um filtro de líquido só na saída que sobra, para não devolver água suja por engano.",
-      "Cuide da areia: a peneira consome areia. Tenha um estoque ou use areia de bioma próximo."
-    ],
-    dica:"Loop fechado não gasta água nova: só repõe o que evapora e o que foi para o eletrolisador."
-  },
-  {
-    id:"frio", titulo:"Loop de resfriamento", tempo:"~30 min", nivel:"Avançado",
-    resumo:"Aquatuner + Steam Turbine com água poluída. É o coração de qualquer base que passa do ciclo 100.",
-    passos:[
-      "Pesquise Temperature Management e HVAC.",
-      "Faça uma sala fechada fora da base para o Aquatuner (ele esquenta muito).",
-      "Coloque a Steam Turbine em cima, na mesma sala, com vapor em volta.",
-      "Encha o loop com água poluída (aguenta mais frio sem congelar).",
-      "Passe o loop pelos tiles atrás da fazenda e dos cômodos críticos.",
-      "Instale um sensor de temperatura de líquido ligado ao aquatuner: liga só quando a água volta quente.",
-      "A turbina devolve energia: ligue na rede com bateria inteligente."
-    ],
-    dica:"Aquatuner resfria 10 kg/s de líquido em cerca de 14 °C. Não é para congelar a base: é para manter estável."
-  },
-  {
-    id:"energia", titulo:"Rede de energia que não desperdiça", tempo:"~15 min", nivel:"Essencial",
-    resumo:"Bateria inteligente, fios separados por consumo e gerador desligando sozinho.",
-    passos:[
-      "Separe a rede pesada (aquatuner, refinaria) da rede leve (luzes, bombas).",
-      "Use fio grosso (Heavi-Watt) na rede pesada e transformador para a leve.",
-      "Instale Smart Battery com fio de automação até o gerador: desliga em 90%, liga em 30%.",
-      "Coloque geradores longe da fazenda — calor de graça não é bom aqui.",
-      "Anote o consumo: cada máquina mostra quantos watts usa no painel."
-    ],
-    dica:"Bateria normal perde carga com o tempo; a inteligente evita que o gerador fique ligado à toa."
-  },
-  {
-    id:"comida", titulo:"Fazenda que não passa fome", tempo:"~20 min", nivel:"Essencial",
-    resumo:"Mealwood no começo, bristle blossom depois. Conta simples: 5 mealwood por duplicante.",
-    passos:[
-      "Mealwood: 600 kcal a cada 3 ciclos = 200 kcal/ciclo. Um duplicante come 1.000 kcal/ciclo → 5 plantas por duplicante.",
-      "Bristle Blossom: 1.600 kcal a cada 6 ciclos ≈ 267 kcal/ciclo → 4 plantas por duplicante (e gasta água).",
-      "Plante em Farm Tile e mantenha a temperatura abaixo de 30 °C.",
-      "Coloque um Chef (cozinheiro) para fazer refeições melhores: mais moral e comida que dura mais.",
-      "Guarde comida em atmosfera de CO2 ou em geladeira: assim não estraga.",
-      "Nunca deixe o estoque cair abaixo de 10 ciclos de comida."
-    ],
-    dica:"Se a plantação parar de crescer, quase sempre é temperatura alta ou falta de fertilizante."
-  }
-];
+GAMES.push({
+  id:"civ6", nome:"Civilization VI", sub:"da primeira cidade à vitória", emoji:"🏛️", cor:"#8a5a1f", tag:"Estratégia",
+  intro:"O erro de quase todo iniciante é expandir devagar. No Civ VI quem tem mais cidades boas ganha: o resto é consequência.",
+  secoes:[
+    {id:"c1", titulo:"Primeiros 50 turnos", resumo:"Duas explorações, três cidades e um Campus. Nessa ordem.", itens:[
+      ["Primeira produção: Scout","Mapa conhecido é decisão melhor: cidade boa vale mais que unidade extra."],
+      ["Segunda unidade: Guerreiro ou segundo Scout","Proteja o colono que vem depois."],
+      ["Funde a segunda cidade no turno 20 a 30","Colono sai com população 2 ou 3, nunca com 1."],
+      ["Terceira e quarta cidades até o turno 60-80","Cada cidade é um motor de ciência e produção."],
+      ["Escolha local com água doce","Rio ou lago: mais moradia (housing) e crescimento mais rápido."],
+      ["Primeiro distrito: Campus","Ciência é a moeda que compra todas as vitórias."],
+      ["Melhore tiles com construtor","Fazenda, mina e pasto rendem para o jogo inteiro."],
+      ["Não declare guerra cedo","Guerra custa produção e trava sua economia."]
+    ]},
+    {id:"c2", titulo:"Cidades e distritos", resumo:"Distrito bem posicionado vale o dobro. Adjacência é o segredo.", itens:[
+      ["Campus encostado em montanha","Cada montanha adjacente dá ciência extra."],
+      ["Zona Industrial perto de minas e pedreiras","Cada 2 minas adjacentes aumentam a produção."],
+      ["Centro Comercial na beira do rio","Adjacência de ouro e rota de comércio extra."],
+      ["Porto se tiver costa","Ouro, comida e produção para cidades litorâneas."],
+      ["Aqueduto para cidade sem água doce","Resolve moradia e destrava bairros."],
+      ["Não empilhe distritos sem plano","Deixe tiles para maravilhas e bairros depois."],
+      ["Governador na cidade que está crescendo","Título de governador é gratuito e forte."]
+    ]},
+    {id:"c3", titulo:"Vitória por ciência", resumo:"O caminho mais direto: Campus, Universidade, Laboratório e o Porto Espacial.", itens:[
+      ["Campus em toda cidade","Com Biblioteca, Universidade e Laboratório de Pesquisa."],
+      ["Políticas de ciência","Use cartas que dão bônus a Campus e a construção de distritos."],
+      ["Busque os eurekas","Cada tecnologia tem um feito que a acelera: faça o feito."],
+      ["Porto Espacial na cidade de maior produção","Produção alta é o que constrói os projetos rápido."],
+      ["Projetos: satélite, lua, Marte, exoplaneta","Quatro projetos em sequência; depois acelere com estações a laser."],
+      ["Proteja-se de guerra","Ciência não sobrevive a exército perdido: tenha defesa mínima."]
+    ]},
+    {id:"c4", titulo:"Vitória por cultura", resumo:"Turismo, não cultura bruta: o que conta é atrair visitantes.", itens:[
+      ["Maravilhas com turismo","Maravilha dá turismo e vira destino de visita."],
+      ["Grandes obras: arte, música, escrita","Encha museus e anfiteatros."],
+      ["Parques nacionais e estâncias","Turismo tardio, mas muito forte."],
+      ["Bandas de rock no fim","Explodem turismo em cidades estrangeiras."],
+      ["Políticas de turismo e comércio aberto","Rota de comércio com outras civs aumenta visitantes."],
+      ["Não negligencie ciência","Sem tecnologia você não chega às maravilhas tardias."]
+    ]},
+    {id:"c5", titulo:"Vitória por domínio", resumo:"Tomar todas as capitais originais. Só funciona com economia de guerra.", itens:[
+      ["Produção antes de exército","Unidade sem reposição é unidade perdida."],
+      ["Cerco é obrigatório","Catapulta, trabuco e canhão derrubam muralha."],
+      ["Atualize unidades com ouro","Guerreiro velho perde para qualquer coisa moderna."],
+      ["Use generais","Bônus de combate e movimento para todo o exército perto."],
+      ["Ataque uma civilização por vez","Guerra em duas frentes estoura sua economia."],
+      ["Domine o mar se houver costa","Fragata e encouraçado tomam cidades litorâneas rápido."]
+    ]},
+    {id:"c6", titulo:"Religião e diplomacia", resumo:"Duas vitórias mais baratas, mas que exigem foco desde o começo.", itens:[
+      ["Religião: funde cedo","Panteão + profeta. Sem profeta, sem religião."],
+      ["Converta a maioria das cidades de cada civ","É a condição de vitória religiosa."],
+      ["Missionários e apóstolos em massa","Fé compra unidade religiosa; use em bloco."],
+      ["Diplomacia: acumule pontos","Congresso Mundial, ajuda a catástrofes e votos."],
+      ["Seja amigo de todos","Aliado vota com você e evita guerra."],
+      ["20 pontos diplomáticos","É a meta: chegou lá, ganhou."]
+    ]}
+  ],
+  dicas:[
+    ["Expandir devagar","3 cidades no turno 80 é derrota anunciada."],
+    ["Ignorar moradia","Cidade sem housing para de crescer."],
+    ["Distrito mal posicionado","Adjacência fraca desperdiça o melhor tile."],
+    ["Esquecer eurekas","Perde 20-40% de tempo em toda a árvore."],
+    ["Guerra sem economia","Exército grande e tesouro vazio quebra a civ."],
+    ["Não usar construtores","Tiles sem melhoria rendem pouco a vida toda."],
+    ["Fundar cidade sem água doce","Cresce devagar e trava bairros."],
+    ["Deixar bárbaros soltos","Bárbaro saqueia melhoria e mata colono."]
+  ],
+  termos:[
+    ["Adjacência","Bônus que um distrito ganha dos tiles ao redor."],
+    ["Eureka","Feito que acelera uma tecnologia específica."],
+    ["Inspiração","Mesma ideia, para civics de cultura."],
+    ["Golden Age","Era dourada: bônus de rendimento por era."],
+    ["Housing","Moradia: limite de crescimento da cidade."],
+    ["Amenities","Conforto: felicidade que evita revolta."],
+    ["Governador","Líder local com promoções próprias."],
+    ["Wonder","Maravilha mundial: bônus único e turismo."]
+  ]
+});
 
-const ERROS = [
-  ["Aceitar duplicante demais", "Cada um custa 100 g/s de O2, 1.000 kcal e água. Só aceite com a base pronta.", "danger"],
-  ["Escavar tudo cedo", "Abrir biomas quentes e com slime traz calor e germes. Escave com objetivo.", "danger"],
-  ["Depender de algas e carvão", "São finitos. Servem para começar, não para sustentar 200 ciclos.", "warn"],
-  ["Ignorar o calor", "Máquina esquenta, plantação morre, duplicante passa mal. Isole e resfrie antes de expandir.", "danger"],
-  ["Deixar CO2 acumular", "CO2 desce e sufoca. Use poço, skimmer ou planta; ventile os cômodos.", "warn"],
-  ["Banheiro sem peneira", "Água poluída vira esgoto e germes. Loop fechado desde cedo.", "warn"],
-  ["Gerador ligado direto na bateria", "Sem Smart Battery, o gerador queima combustível sem parar.", "warn"],
-  ["Duto entupido", "Gás ou líquido sem saída para o fluxo e a máquina desliga. Sempre deixe alívio.", "warn"],
-  ["Esquecer a pia", "Sem lavar as mãos, os germes se espalham pela comida.", "warn"],
-  ["Construir sem espaço para dutos", "Deixe corredores de 2 tiles: depois não cabe cano nem fio.", "warn"],
-  ["Moral baixa", "Duplicante estressado vomita, quebra máquina e briga. Invista em sala e decoração.", "warn"],
-  ["Salvar só no fim", "Salve antes de cada escavação grande e de cada experimento.", "warn"]
-];
+GAMES.push({
+  id:"sims4", nome:"The Sims 4", sub:"4 desafios para jogar em sequência", emoji:"🏠", cor:"#5a3f7a", tag:"Desafios",
+  intro:"Quatro desafios que mudam o jeito de jogar: um sobre tempo, um sobre herança, um sobre cor e um sobre começar do nada.",
+  secoes:[
+    {id:"s-decadas", titulo:"Desafio das Décadas — regras gerais", resumo:"10 gerações, uma por década, de 1890 até hoje. A regra de ouro: só existe o que existia na época.", itens:[
+      ["Uma geração por década","1890, 1900, 1910... até os anos 2020. Cada geração vive a década dela e morre de velhice para passar o bastão."],
+      ["Um herdeiro por geração","Só um filho continua a família. Os outros saem de casa quando crescem."],
+      ["Regra de época vale para tudo","Móvel, roupa, cabelo, eletrodoméstico, carreira e diversão: se não existia naquele ano, não usa."],
+      ["Sem trapaça de dinheiro","A família vive do salário e do que produz. Nada de motherlode."],
+      ["A casa é a mesma da família","Reforme a casa a cada geração em vez de mudar: é o diário visual do desafio."],
+      ["Anote as regras da década atual","Deixe escrito o que pode e o que não pode. É o que evita trapaça sem querer."],
+      ["Envelhecimento ligado","Sem ele a década não acaba e o desafio trava."],
+      ["No fim de cada década, um balanço","Anote o que a família conquistou. Vira a história da linhagem."]
+    ]},
+    {id:"s-decadas-anos", titulo:"Regras de cada década", resumo:"O que pode usar, que carreira faz sentido e como era a vida em cada época.", itens:[
+      ["1890–1899: sem luz, sem encanamento","Fogão a lenha, lampião a óleo, banheiro no quintal, água do poço. Sem carro e sem telefone. Carreiras: fazendeiro, escritor, costureira, professor. Roupa longa, sem maquiagem, muitos filhos."],
+      ["1900–1909: ainda sem eletricidade","A casa segue no lampião. Telefone só em casa rica, carro é luxo raro. Carreiras: operário, professora, enfermeira, agricultor."],
+      ["1910–1919: chega a luz elétrica","Luz elétrica e telefone aparecem, rádio só no fim da década. Sem TV, sem geladeira. Carreiras: fábrica, professora, enfermeira. Mulheres começam a trabalhar fora."],
+      ["1920–1929: rádio, carro e festa","Rádio, telefone e carro popular. Geladeira ainda não: use gelo. Moda curta, jazz, cabelo curto. Carreiras: artista, jornalista, bar, vendedor."],
+      ["1930–1939: a Grande Depressão","Dinheiro curto: sem luxo, sem festa cara. Horta no quintal, costura em casa, conserto em vez de comprar. Carreiras: operário, agricultor, costureira."],
+      ["1940–1949: guerra e racionamento","Racionamento de comida e tecido. Mulheres em fábrica. Sem eletrodoméstico novo em casa. Carreiras: fábrica, enfermeira, militar, agricultor."],
+      ["1950–1959: subúrbio e TV","TV, geladeira, máquina de lavar e fogão elétrico. Casa com cerca branca, carro grande. Carreiras: vendedor, professor, dona de casa, escritor."],
+      ["1960–1969: cor, música e TV colorida","Cores fortes, cabelo grande, música. TV colorida e toca-discos. Carreiras: músico, professor, ativista, jornalista."],
+      ["1970–1979: micro-ondas e laranja","Micro-ondas, forno elétrico, carro grande. Decoração laranja, marrom e verde. Carreiras: engenheiro, dono de loja, professor."],
+      ["1980–1989: computador e neon","Computador, videocassete, walkman, TV de controle remoto. Neon, ombreira, cabelo armado. Carreiras: executivo, programador, pop star."],
+      ["1990 em diante (se quiser continuar)","Internet discada, celular grande, depois smartphone e redes sociais. Carreiras: programador, influenciador, desenvolvedor de jogos."]
+    ]},
+    {id:"s-viuva", titulo:"Desafio da Viúva Negra — regras completas", resumo:"Uma sim, dez casamentos, dez lápides no jardim. A herança é o salário.", itens:[
+      ["Regra 1: comece sozinha","Uma sim adulta, casa simples, sem parentes morando junto. Dinheiro inicial baixo."],
+      ["Regra 2: dez casamentos, um por vez","Só casa com o próximo depois que o anterior morrer. Sem divórcio: o desafio é viuvez."],
+      ["Regra 3: a morte é do jogo, não sua","Nada de trapaça para matar. A morte vem de velhice, doença ou acidente do próprio jogo."],
+      ["Regra 4: guarde as dez lápides","Urna ou lápide de cada marido no jardim, à vista. É o placar do desafio."],
+      ["Regra 5: herde tudo","Casa, dinheiro e carro do marido passam para ela. É assim que a casa cresce."],
+      ["Regra 6: escolha bem os alvos","Marido rico, idoso e com pouca família rende mais herança e menos cobrança."],
+      ["Regra 7: sem emprego (opcional)","A versão clássica vive só da herança. Se preferir, trabalhe, mas o foco é a herança."],
+      ["Regra 8: reputação importa","Se a fama de assassina aparecer, os próximos candidatos fogem. Cuide da imagem."],
+      ["Regra 9: filhos são opcionais","Se tiver, um herdeiro continua a história depois das dez lápides."],
+      ["Regra 10: a meta final","Dez lápides no jardim e a casa dos sonhos comprada com a herança."]
+    ]},
+    {id:"s-nsb", titulo:"Not So Berry — regras gerais", resumo:"10 gerações, uma cor por geração. A cor manda no cabelo, na roupa e na casa.", itens:[
+      ["Dez gerações, dez cores","Cada geração tem uma cor própria. A cor aparece no cabelo, na roupa, no quarto e na decoração."],
+      ["Um herdeiro por geração","Só um filho continua; os irmãos saem de casa quando crescem."],
+      ["Cada geração tem 3 traços, 1 carreira e 1 aspiração","São obrigatórios e definidos pela cor. Você escolhe o resto da vida do sim."],
+      ["A geração só termina com as duas metas","Carreira no topo e aspiração completa. Só então o herdeiro assume."],
+      ["Sem trapaça de dinheiro","A família cresce com o trabalho de cada geração."],
+      ["Envelhecimento normal","A geração morre de velhice e passa o bastão."],
+      ["A casa muda de cor a cada geração","Reforma o quarto e a decoração na cor da vez: é a marca do desafio."],
+      ["Anote as metas antes de começar","A lista é longa: deixe aberta ao lado do jogo."]
+    ]},
+    {id:"s-nsb-cores", titulo:"Not So Berry — as 10 cores", resumo:"A ordem das cores e o plano de cada geração, em português.", itens:[
+      ["1. Menta (Mint) — a cientista","Carreira: Cientista. Aspiração: Cérebro Nerd. Traços: Gênio, Perfeccionista, Materialista. Meta: topo da carreira e aspiração completa; casa com toque de verde-menta."],
+      ["2. Rosa (Rose) — a romântica","Carreira: Política. Aspiração: Amiga do Mundo. Traços: Romântica, Sociável, Vaidosa. Meta: chegar ao topo da política e completar a aspiração; tudo em rosa."],
+      ["3. Amarelo (Yellow) — a cozinheira","Carreira: Chef. Aspiração: Chef Master. Traços: Perfeccionista, Comilona, Organizada. Meta: topo da carreira de chef e aspiração completa; cozinha amarela."],
+      ["4. Cinza (Grey) — a solitária","Carreira: Criminosa. Aspiração: Chefona do Crime. Traços: Solitária, Sombria, Cleptomaníaca. Meta: topo do crime e aspiração completa; casa em cinza e preto."],
+      ["5. Ameixa (Plum) — a médica","Carreira: Médica. Aspiração: Gênio da Ciência. Traços: Gênio, Ambiciosa, Rata de Biblioteca. Meta: topo da medicina e aspiração completa; detalhes em ameixa."],
+      ["6. Laranja (Orange) — a atleta","Carreira: Atleta. Aspiração: Fisiculturista. Traços: Ativa, Brincalhona, Autoconfiante. Meta: topo do esporte e aspiração completa; casa laranja."],
+      ["7. Pink — a famosa","Carreira: Influenciadora de Moda. Aspiração: Festa Animal. Traços: Extrovertida, Materialista, Narcisista. Meta: topo da influência e aspiração completa; tudo pink."],
+      ["8. Pêssego (Peach) — a mãe de família","Carreira: Professora. Aspiração: Família Grande e Feliz. Traços: Familiar, Boa, Organizada. Meta: topo da educação e aspiração completa; casa em pêssego."],
+      ["9. Verde (Green) — a natureza","Carreira: Conservacionista. Aspiração: Botânica Autônoma. Traços: Amante da Natureza, Vegetariana, Boa. Meta: topo da carreira e aspiração completa; jardim e casa verdes."],
+      ["10. Roxo (Purple) — a fechada","Carreira: Escritora. Aspiração: Autora Bestseller. Traços: Sombria, Criativa, Solitária. Meta: topo da escrita e aspiração completa; fecha a linhagem em roxo."]
+    ]},
+    {id:"s-lixo", titulo:"Lixo ao Luxo — regras completas", resumo:"Zero dinheiro, sem casa, um sim só. Termina em mansão com piscina.", itens:[
+      ["Regra 1: comece com zero","Lote vazio, um sim adulto, 0 simoleons. Zere uma única vez e nunca mais use trapaça."],
+      ["Regra 2: sem teto no começo","Durma em banco de praça, biblioteca ou sofá de conhecido. Coma de jardim comunitário e chuveiro público."],
+      ["Regra 3: a renda é a coleta","Minerais, sapos, peixes, frutas e flores. Venda tudo: é o caixa do começo."],
+      ["Fase 1 (0 a 5 mil): sobreviver","Só coleta e comida grátis. Objetivo: 5 mil guardados sem gastar em luxo."],
+      ["Fase 2 (5 mil): primeiro teto","Barraca, fogueira, chuveiro público e cadeira. Ainda sem casa."],
+      ["Fase 3 (10 mil): primeira casa","Um quarto, banheiro e cozinha. Cama de verdade e geladeira."],
+      ["Fase 4 (50 mil): casa boa","Dois quartos, móveis bons, carreira no topo e um negócio próprio."],
+      ["Fase 5 (100 mil): mansão","Casa grande com piscina, decoração boa e dinheiro sobrando."],
+      ["Regra 4: nada de presente fácil","Não peça dinheiro emprestado, não use recompensa de trapaça, não venda item de trapaça."],
+      ["Regra 5: envelhecimento normal","O sim envelhece e a história continua com o herdeiro, se quiser."],
+      ["Regra 6: complete uma aspiração no caminho","Fortuna ou criatividade: dá recompensa e dinheiro para a próxima fase."],
+      ["Regra 7: anote cada fase","Print da casa em cada meta: no fim vira antes e depois."]
+    ]},
+    {id:"s-legado", titulo:"Regras de legado (valem para os 4)", resumo:"Como não se perder no meio de um desafio de 10 gerações.", itens:[
+      ["Envelhecimento ligado, vida normal","Sem isso a geração não passa e o desafio trava."],
+      ["Um herdeiro por geração","Escolha pelo traço ou pela história, não pelo azar."],
+      ["Dinheiro da família é um só","Não separe contas: a casa é da linhagem."],
+      ["Salve com nome diferente a cada geração","Ex.: Familia_Geracao3: se der errado, você volta um passo."],
+      ["Escreva o diário da família","Uma linha por geração. No fim vira uma história de verdade."],
+      ["Não use trapaça além da regra inicial","Trapaça no meio mata a graça do desafio."]
+    ]}
+  ],
+  dicas:[
+    ["Começar sem anotar as regras","No meio do desafio você esquece e perde a graça."],
+    ["Escolher herdeiro por beleza","Escolha pelo traço que combina com a próxima meta."],
+    ["Deixar a casa parada","Cada geração deve deixar a casa um pouco melhor."],
+    ["Ignorar a aspiração","Ela dá recompensa e dinheiro: é o motor do desafio."],
+    ["Salvar por cima","Salve com o nome da geração para poder voltar."],
+    ["Muitos filhos sem planejar","Filho a mais é dinheiro e tempo a menos."]
+  ],
+  termos:[
+    ["Legado","Desafio de várias gerações na mesma família."],
+    ["Herdeiro","O sim que continua a linhagem."],
+    ["Aspiração","Objetivo de vida do sim: dá recompensa ao completar."],
+    ["Traço","Característica de personalidade que muda o comportamento."],
+    ["Lote vazio","Terreno sem casa, usado para começar do zero."],
+    ["Build/Buy","Modo de construção e compra de móveis."]
+  ]
+});
 
-const GLOSSARIO = [
-  ["Duplicante", "O bonequinho que você controla. Consome 100 g/s de O2 e 1.000 kcal por ciclo."],
-  ["Ciclo", "Um dia do jogo = 600 segundos reais (na velocidade normal)."],
-  ["SPOM", "Sistema de eletrólise: eletrolisador + bombas + gerador de hidrogênio. Produz O2 e energia."],
-  ["Eletrolisador", "1.000 g/s de água → 888 g/s de O2 + 112 g/s de H2. Sustenta 8 duplicantes."],
-  ["Difusor de oxigênio", "550 g/s de algas → 500 g/s de O2. Bom no começo, limitado pelas algas."],
-  ["Water Sieve", "Peneira: 5 kg/s de água poluída + areia → 5 kg/s de água limpa."],
-  ["Carbon Skimmer", "Depurador: usa água para retirar CO2 do ar e devolve água poluída."],
-  ["Aquatuner", "Resfria o líquido do loop em cerca de 14 °C. Gasta 1.200 W e esquenta muito."],
-  ["Steam Turbine", "Turbina: absorve vapor quente, gera energia e devolve água. Parceira do aquatuner."],
-  ["Smart Battery", "Bateria inteligente: com automação, liga e desliga o gerador sozinha."],
-  ["Atmo Suit", "Traje espacial: permite trabalhar em zonas quentes ou sem ar."],
-  ["Geyser", "Fonte infinita de água, vapor ou gás. É o que torna a colônia sustentável."],
-  ["Farm Tile", "Tiles de plantio. Sem eles a planta não cresce no ritmo certo."],
-  ["Mealwood", "Planta inicial: 600 kcal a cada 3 ciclos. 5 plantas por duplicante."],
-  ["Bristle Blossom", "Planta que gasta água: 1.600 kcal a cada 6 ciclos, precisa de luz."],
-  ["Hatch", "Criatura que come minerais e produz carvão."],
-  ["Moral", "Quanto o duplicante aguenta de habilidade. Moral baixa = estresse."],
-  ["Estresse", "Acima de 100% o duplicante surta. Sobe com sujeira, calor, fome e moral baixa."],
-  ["Overlay", "Camada de visualização (oxigênio, calor, encanamento). Aprenda a usar o de temperatura."],
-  ["Abissalita", "Pedra que bloqueia calor. Não escave sem necessidade: ela protege a base."]
-];
+GAMES.push({
+  id:"banished", nome:"Banished", sub:"vila que cresce sozinha", emoji:"🌾", cor:"#2f7a4f", tag:"Construção",
+  intro:"Sobreviver ao primeiro inverno é fácil. O difícil é crescer sem fome, sem frio e sem esgotar a caça.",
+  secoes:[
+    {id:"b1", titulo:"Ano 1: sobreviver ao inverno", resumo:"Comida, lenha e ferramentas antes de qualquer ambição.", itens:[
+      ["Construa 1 casa de coleta (Gatherer's Hut)","Coleta frutas, cogumelos e raízes: a comida mais estável do começo."],
+      ["Construa 1 cabana de caça (Hunting Cabin)","Carne e couro. Um caçador por cabana é o suficiente."],
+      ["Coloque 2 lenhadores (Woodcutter)","Lenha é aquecimento: sem ela a vila congela no inverno."],
+      ["Construa celeiro e depósito","Comida largada no chão estraga e some."],
+      ["Ferreiro para ferramentas de ferro","Ferramenta de ferro dura muito mais que a de pedra."],
+      ["Não construa casas demais","Cada casa nova é uma boca a mais para alimentar."],
+      ["Guarde comida para 2 invernos","Regra prática: 100 de comida por morador antes do frio."]
+    ]},
+    {id:"b2", titulo:"Comida: a base de tudo", resumo:"Quatro fontes diferentes para não depender de uma só.", itens:[
+      ["Coleta (Gatherer's Hut)","Rende o ano inteiro e não esgota se a floresta estiver de pé."],
+      ["Caça (Hunting Cabin)","Carne e couro; rende bem em floresta com veados."],
+      ["Pesca (Fishing Dock)","Comida constante no rio, ótima para o inverno."],
+      ["Fazenda (Crop Field)","Grão, batata e abóbora: grande volume, mas só na colheita."],
+      ["Pomar (Orchard)","Frutas que duram e viram álcool na taverna."],
+      ["Pasto (Pasture)","Gado dá leite, carne e couro."],
+      ["Nunca dependa só da caça","Caça esgota se você cercar a área de construções."]
+    ]},
+    {id:"b3", titulo:"Evoluir através da caça", resumo:"A caça não é só comida: é couro, e couro é moeda de troca.", itens:[
+      ["1 cabana de caça por área de floresta","Mais cabanas no mesmo lugar esgotam os veados."],
+      ["Couro vira roupa no alfaiate (Tailor)","Roupa é obrigatória no inverno e sobra para vender."],
+      ["Venda couro e roupa no posto de comércio","Trading Post: é a renda que compra sementes e gado."],
+      ["Troque por sementes e animais, não por comida","Comida comprada acaba; semente e gado produzem para sempre."],
+      ["Use a carne para segurar o inverno","Caça rende mais no fim do outono: estoque antes do frio."],
+      ["Não cerque a floresta","Construção em cima do mato espanta o veado: deixe corredores verdes."],
+      ["Combine caça com coleta","As duas usam a mesma floresta e se sustentam juntas."]
+    ]},
+    {id:"b4", titulo:"Vila que se sustenta", resumo:"Escola, hospital, taverna e mercado: crescer sem caos.", itens:[
+      ["Escola cedo","Morador educado produz mais e vive melhor: é o melhor investimento."],
+      ["Hospital + herbalista","Doença sem hospital dizima vila pequena."],
+      ["Taverna para felicidade","Felicidade alta aumenta produção e nascimento."],
+      ["Mercado (Market) no centro","Distribui comida e reduz caminhada dos moradores."],
+      ["Poço e cemitério","Saúde básica e moral da vila."],
+      ["Floresta manejada (Forester)","Replanta árvore: madeira infinita sem acabar com o mapa."],
+      ["Pedreira e mina só depois","Pedra e ferro custam caro em comida e mão de obra."]
+    ]},
+    {id:"b5", titulo:"Comércio e expansão", resumo:"Comprar o que falta e vender o que sobra, sem inflar a vila.", itens:[
+      ["Posto de comércio com barco ou carroça","Escolha o que rende mais: couro, roupa, lenha ou ferramenta."],
+      ["Venda excedente, nunca o essencial","Só venda o que sobra depois do estoque de inverno."],
+      ["Compre sementes e gado primeiro","Depois ferramenta e pedra."],
+      ["Cresça uma casa por vez","Cada casa nova precisa de comida, lenha e trabalho."],
+      ["Aceite só quem tem trabalho","Morador sem função consome e não produz."],
+      ["Planeje o layout","Casas perto do trabalho: caminhada longa é produção perdida."]
+    ]}
+  ],
+  dicas:[
+    ["Muitas casas de uma vez","Explosão populacional vira fome no inverno seguinte."],
+    ["Só caçar","A caça esgota e a vila morre de fome."],
+    ["Esquecer a lenha","Frio mata mais rápido que fome."],
+    ["Construir em cima da floresta","Espanta caça e coleta."],
+    ["Ignorar escola","Produção fica baixa para sempre."],
+    ["Vender o estoque de inverno","Dinheiro no bolso não alimenta ninguém em janeiro."],
+    ["Ferramenta de pedra para sempre","Quebra rápido e trava a produção."],
+    ["Sem hospital","Uma gripe vira epidemia."]
+  ],
+  termos:[
+    ["Gatherer's Hut","Cabana de coleta: frutas, cogumelos e raízes."],
+    ["Hunting Cabin","Cabana de caça: carne e couro."],
+    ["Trading Post","Posto de comércio: troca com mercadores."],
+    ["Forester","Manejo de floresta: replanta árvores."],
+    ["Tailor","Alfaiate: transforma couro em roupa."],
+    ["Market","Mercado: distribui comida pela vila."],
+    ["Herbalist","Ervanária: remédio caseiro."],
+    ["Nomad","Grupo que chega pedindo para morar: aceite com critério."]
+  ]
+});
 
-/* ================= estado ================= */
-const KEY = "oni-guia-v1";
-const def = { feitos:{}, sust:{}, tema:"light" };
+const KEY = "gj-v1";
+const def = { feitos:{}, tema:"light" };
 let S = carregar();
-function carregar(){
-  try { return Object.assign({}, def, JSON.parse(localStorage.getItem(KEY) || "{}")); }
-  catch(e){ return Object.assign({}, def); }
-}
+function carregar(){ try { return Object.assign({}, def, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch(e){ return Object.assign({}, def); } }
 function salvar(){ try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e){} }
 function toast(msg){
   const t = document.getElementById("toast");
@@ -330,269 +626,362 @@ function toast(msg){
   clearTimeout(t._t); t._t = setTimeout(() => t.classList.remove("on"), 1800);
 }
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const norm = s => String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+const chave = (g,s,i) => g.id + "/" + s.id + "/" + i;
 
-function progressoFase(f){
-  const total = f.itens.length;
-  const feitos = f.itens.filter((_,i) => S.feitos[f.id + ":" + i]).length;
-  return { feitos, total, pct: Math.round(feitos/total*100) };
+function progJogo(g){
+  let f = 0, t = 0;
+  g.secoes.forEach(s => { t += s.itens.length; f += s.itens.filter((_,i) => S.feitos[chave(g,s,i)]).length; });
+  return { f, t, pct: t ? Math.round(f/t*100) : 0 };
 }
-function progressoGeral(){
-  let feitos = 0, total = 0;
-  FASES.forEach(f => { const p = progressoFase(f); feitos += p.feitos; total += p.total; });
-  return { feitos, total, pct: total ? Math.round(feitos/total*100) : 0 };
-}
-function progressoSust(){
-  const feitos = SUSTENTAVEL.filter((_,i) => S.sust[i]).length;
-  return { feitos, total: SUSTENTAVEL.length, pct: Math.round(feitos/SUSTENTAVEL.length*100) };
+function progGeral(){
+  let f = 0, t = 0;
+  GAMES.forEach(g => { const p = progJogo(g); f += p.f; t += p.t; });
+  return { f, t, pct: t ? Math.round(f/t*100) : 0 };
 }
 
-/* ================= views ================= */
+/* ============ views ============ */
 function viewHome(){
-  const g = progressoGeral(), s = progressoSust();
+  const g = progGeral();
   return `
   <div class="hero">
-    <div class="eyebrow">Oxygen Not Included</div>
-    <h1>Do ciclo 1 ao 200, sem morrer de calor</h1>
-    <p>Seis fases em ordem, com checklist que salva seu progresso. Faça a fase de baixo antes de subir: é assim que a colônia não quebra.</p>
+    <div class="eyebrow">Guia dos Jogos</div>
+    <h1>Cinco jogos, um plano para cada</h1>
+    <p>Colônia, sobrevivência, império, legado e vila. Cada jogo tem fases com checklist que salva seu progresso — e os desafios do The Sims 4 com as regras prontas.</p>
     <div class="stats">
-      <div class="stat"><b>${g.feitos}/${g.total}</b><span>tarefas</span></div>
-      <div class="stat"><b>${g.pct}%</b><span>do caminho</span></div>
-      <div class="stat"><b>${s.feitos}/${s.total}</b><span>sustentável</span></div>
+      <div class="stat"><b>${GAMES.length}</b><span>jogos</span></div>
+      <div class="stat"><b>${g.f}/${g.t}</b><span>tarefas</span></div>
+      <div class="stat"><b>${g.pct}%</b><span>do total</span></div>
     </div>
   </div>
-
-  <div class="sect"><h2>Fases</h2><small>toque para abrir</small></div>
-  ${FASES.map(f => {
-    const p = progressoFase(f);
-    return `<a href="#/fase/${f.id}"><div class="card">
-      <div class="fase">
-        <div class="fnum" style="background:${f.cor}">${f.n}</div>
+  <div class="sect"><h2>Escolha o jogo</h2><small>toque para abrir</small></div>
+  ${GAMES.map(x => {
+    const p = progJogo(x);
+    return `<a href="#/jogo/${x.id}"><div class="card">
+      <div class="jogo">
+        <div class="jico" style="background:${x.cor}">${x.emoji}</div>
         <div style="flex:1;min-width:0">
-          <h3>${esc(f.titulo)}</h3>
-          <p>${esc(f.resumo)}</p>
+          <h3>${esc(x.nome)}</h3>
+          <p>${esc(x.sub)}</p>
           <div class="bar"><i style="width:${p.pct}%"></i></div>
-          <div class="meta"><span>${esc(f.quando)}</span><span>${p.feitos}/${p.total} · ${p.pct}%</span></div>
+          <div class="meta"><span>${esc(x.tag)} · ${x.secoes.length} seções</span><span>${p.f}/${p.t} · ${p.pct}%</span></div>
         </div>
       </div>
     </div></a>`;
   }).join("")}
-
-  <div class="sect"><h2>Colônia sustentável</h2><small>${s.feitos}/${s.total}</small></div>
-  <div class="card">
-    <p style="margin:0 0 6px;color:var(--ink2);font-size:14.5px">Marque o que já está de pé. Com os dez itens, a base funciona sozinha.</p>
-    ${SUSTENTAVEL.map(([t,d],i) => `
-      <div class="chk ${S.sust[i]?"on":""}" data-sust="${i}">
-        <div class="box">✓</div>
-        <div class="txt">${esc(t)}<small>${esc(d)}</small></div>
-      </div>`).join("")}
-  </div>
-
-  <div class="callout warn"><b>Regra de ouro:</b> calor mata mais que fome. Antes de aumentar a colônia, garanta oxigênio, comida, água e temperatura. Nessa ordem.</div>
-  <div class="footer">Números da versão base (vanilla). DLCs como Spaced Out mudam algumas proporções.</div>`;
+  <div class="callout">Marque as caixas conforme faz no jogo. O progresso fica salvo neste aparelho, mesmo se fechar o app.</div>
+  <div class="footer">Guias escritos para jogar sem consultar wiki no meio da partida. Números da versão base de cada jogo.</div>`;
 }
 
-function viewFase(id){
-  const f = FASES.find(x => x.id === id);
-  if (!f) return viewHome();
-  const p = progressoFase(f);
+function viewJogo(id){
+  const g = GAMES.find(x => x.id === id);
+  if (!g) return viewHome();
+  const p = progJogo(g);
   return `
   <div class="tp-head">
-    <div class="eyebrow" style="color:${f.cor}">Fase ${f.n} · ${esc(f.quando)}</div>
-    <h1>${esc(f.titulo)}</h1>
-    <div class="sub">${esc(f.resumo)}</div>
+    <div class="eyebrow" style="color:${g.cor}">${esc(g.tag)}</div>
+    <h1>${g.emoji} ${esc(g.nome)}</h1>
+    <div class="sub">${esc(g.intro)}</div>
   </div>
   <div class="bar" style="margin:14px 0 4px"><i style="width:${p.pct}%"></i></div>
-  <div class="meta" style="margin-bottom:10px"><span>${p.feitos} de ${p.total} concluídos</span><span>${p.pct}%</span></div>
+  <div class="meta" style="margin-bottom:6px"><span>${p.f} de ${p.t} tarefas</span><span>${p.pct}%</span></div>
+  ${g.id === "oni" ? `<div class="row" style="margin:10px 0 4px"><a class="btn" href="#/calc">🧮 Calculadora da colônia</a></div>` : ""}
+
+  <div class="sect"><h2>Fases</h2><small>toque para abrir</small></div>
+  ${g.secoes.map((s, idx) => {
+    const feitos = s.itens.filter((_,i) => S.feitos[chave(g,s,i)]).length;
+    const pct = Math.round(feitos/s.itens.length*100);
+    return `<div class="sec-card" data-sec="${s.id}">
+      <div class="sec-head" data-toggle="${s.id}">
+        <div class="sec-num" style="background:${g.cor}">${idx+1}</div>
+        <div style="flex:1;min-width:0">
+          <h3>${esc(s.titulo)}</h3>
+          <p>${esc(s.resumo)}</p>
+          <div class="bar" style="margin-top:8px"><i style="width:${pct}%"></i></div>
+          <div class="meta"><span>${feitos}/${s.itens.length}</span><span>${pct}%</span></div>
+        </div>
+        <div class="chev">▾</div>
+      </div>
+      <div class="sec-body">
+        ${s.itens.map(([t,d],i) => `
+          <div class="chk ${S.feitos[chave(g,s,i)]?"on":""}" data-g="${g.id}" data-s="${s.id}" data-i="${i}">
+            <div class="box">✓</div>
+            <div class="txt">${esc(t)}<small>${esc(d)}</small></div>
+          </div>`).join("")}
+      </div>
+    </div>`;
+  }).join("")}
+
+  <div class="sect"><h2>Erros comuns</h2><small>${g.dicas.length}</small></div>
+  ${g.dicas.map(([t,d]) => `<div class="callout warn"><b>${esc(t)}</b><br>${esc(d)}</div>`).join("")}
+
+  <div class="sect"><h2>Termos</h2><small>${g.termos.length}</small></div>
   <div class="card">
-    ${f.itens.map(([t,d],i) => `
-      <div class="chk ${S.feitos[f.id+":"+i]?"on":""}" data-fase="${f.id}" data-i="${i}">
-        <div class="box">✓</div>
-        <div class="txt">${esc(t)}<small>${esc(d)}</small></div>
+    ${g.termos.slice().sort((a,b) => a[0].localeCompare(b[0],"pt-BR")).map(([t,d]) => `
+      <div style="padding:9px 0;border-bottom:1px dashed var(--line)">
+        <b style="font-family:Georgia,serif;font-size:15.5px">${esc(t)}</b>
+        <div style="color:var(--ink2);font-size:13.5px;margin-top:2px">${esc(d)}</div>
       </div>`).join("")}
   </div>
-  <div class="row" style="margin-top:14px">
-    <a class="btn" href="#/">← Todas as fases</a>
-    ${FASES[FASES.indexOf(f)+1] ? `<a class="btn primary" href="#/fase/${FASES[FASES.indexOf(f)+1].id}">Próxima fase →</a>` : `<a class="btn primary" href="#/calc">Ver as contas →</a>`}
-  </div>`;
+  <div class="row" style="margin-top:16px"><a class="btn" href="#/">← Todos os jogos</a><a class="btn ghost" href="#/progresso">Ver progresso</a></div>`;
 }
+
+function viewBusca(){
+  return `
+  <div class="tp-head">
+    <div class="eyebrow">Buscar</div>
+    <h1>O que você precisa agora?</h1>
+    <div class="sub">Digite uma palavra: calor, inverno, herdeiro, distrito, caça...</div>
+  </div>
+  <input class="busca" id="q" placeholder="Ex.: inverno, calor, herdeiro, caça, vitória" autocomplete="off">
+  <div id="res"></div>`;
+}
+
+function buscar(q){
+  const n = norm(q);
+  if (!n) return `<div class="callout">Digite pelo menos uma letra.</div>`;
+  const out = [];
+  GAMES.forEach(g => {
+    g.secoes.forEach(s => {
+      s.itens.forEach(([t,d]) => {
+        if (norm(t).includes(n) || norm(d).includes(n)) out.push({jogo:g, sec:s, t, d});
+      });
+    });
+    g.dicas.forEach(([t,d]) => { if (norm(t).includes(n) || norm(d).includes(n)) out.push({jogo:g, sec:null, t, d, erro:true}); });
+    g.termos.forEach(([t,d]) => { if (norm(t).includes(n) || norm(d).includes(n)) out.push({jogo:g, sec:null, t, d, termo:true}); });
+  });
+  if (!out.length) return `<div class="callout warn">Nada encontrado para "${esc(q)}". Tente outra palavra.</div>`;
+  return `<div class="sect"><h2>${out.length} resultado${out.length>1?"s":""}</h2></div>` + out.slice(0,60).map(r => `
+    <a href="#/jogo/${r.jogo.id}"><div class="card" style="padding:13px 15px">
+      <div style="font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:${r.jogo.cor};font-weight:700">${r.jogo.emoji} ${esc(r.jogo.nome)}${r.erro ? " · erro" : r.termo ? " · termo" : r.sec ? " · " + esc(r.sec.titulo) : ""}</div>
+      <div style="font-weight:600;margin-top:3px">${esc(r.t)}</div>
+      <div style="color:var(--ink2);font-size:13.5px;margin-top:2px">${esc(r.d)}</div>
+    </div></a>`).join("");
+}
+
+const ABAS_CALC = [["oni","ONI"],["zomboid","Zomboid"],["banished","Banished"],["sims4","Sims 4"]];
 
 function viewCalc(){
+  const aba = S.aba || "oni";
   return `
   <div class="tp-head">
-    <div class="eyebrow">Calculadora</div>
-    <h1>Quanto a colônia precisa</h1>
-    <div class="sub">Arraste para o número de duplicantes e veja o que construir.</div>
+    <div class="eyebrow">Contas</div>
+    <h1>Fazer a conta antes de jogar</h1>
+    <div class="sub">Escolha o jogo. Cada conta usa as regras daquele jogo.</div>
   </div>
-  <div class="card">
-    <div class="row" style="justify-content:space-between;align-items:baseline">
-      <span class="txt">Duplicantes</span>
-      <span class="big" id="ndupes">6</span>
-    </div>
-    <input class="slider" type="range" min="1" max="24" value="6" id="sliderDupes">
+  <div class="tabs">
+    ${ABAS_CALC.map(([id,nome]) => `<button data-aba="${id}" class="${aba===id?"on":""}">${nome}</button>`).join("")}
   </div>
-  <div class="card">
-    <h3 style="margin:0 0 8px;font-size:17px">Oxigênio</h3>
-    <div class="kv" id="outO2"></div>
-  </div>
-  <div class="card">
-    <h3 style="margin:0 0 8px;font-size:17px">Água</h3>
-    <div class="kv" id="outAgua"></div>
-  </div>
-  <div class="card">
-    <h3 style="margin:0 0 8px;font-size:17px">Comida</h3>
-    <div class="kv" id="outComida"></div>
-  </div>
-  <div class="card">
-    <h3 style="margin:0 0 8px;font-size:17px">Outros</h3>
-    <div class="kv" id="outOutros"></div>
-  </div>
-  <div class="callout">Conta base: duplicante = 100 g/s de O2 e 1.000 kcal/ciclo. Eletrolisador = 888 g/s de O2 com 1.000 g/s de água. Ciclo = 600 s.</div>`;
+  <div id="calcBox">${corpoCalc(aba)}</div>`;
 }
 
-function atualizarCalc(n){
-  const o2 = n * 100;
-  const eletro = Math.ceil(o2 / 888);
-  const aguaO2 = n * 100 / 888 * 1000; // g/s de água
-  const aguaCiclo = aguaO2 * 600 / 1000; // kg por ciclo
-  const algas = Math.ceil(o2 / 500); // difusores
-  const meal = n * 5;
-  const bristle = n * 4;
-  const banheiro = n * 5; // kg de água por ciclo (5 kg por uso)
-  const co2 = n * 2;
-  document.getElementById("outO2").innerHTML = `
-    <span>Consumo total</span><span>${o2} g/s</span>
-    <span>Eletrolisadores</span><span>${eletro}</span>
-    <span>Difusores de alga</span><span>${algas}</span>`;
-  document.getElementById("outAgua").innerHTML = `
-    <span>Para o oxigênio</span><span>${aguaCiclo.toFixed(0)} kg/ciclo</span>
-    <span>Banheiro (lavatório)</span><span>${banheiro} kg/ciclo</span>
-    <span>Total aproximado</span><span>${(aguaCiclo + banheiro).toFixed(0)} kg/ciclo</span>`;
-  document.getElementById("outComida").innerHTML = `
-    <span>Consumo</span><span>${n * 1000} kcal/ciclo</span>
-    <span>Mealwood</span><span>${meal} plantas</span>
-    <span>Bristle Blossom</span><span>${bristle} plantas</span>`;
-  document.getElementById("outOutros").innerHTML = `
-    <span>CO2 produzido</span><span>${co2} g/s</span>
-    <span>Camas</span><span>${n}</span>
-    <span>Lavatórios</span><span>${Math.max(1, Math.ceil(n / 4))}</span>`;
-}
-
-function viewReceitas(){
-  return `
-  <div class="tp-head">
-    <div class="eyebrow">Receitas</div>
-    <h1>Construções que resolvem</h1>
-    <div class="sub">Passo a passo das cinco montagens que sustentam a colônia.</div>
-  </div>
-  ${RECEITAS.map(r => `
-    <a href="#/receita/${r.id}"><div class="card">
-      <div class="row" style="justify-content:space-between">
-        <h3 style="margin:0;font-size:17px">${esc(r.titulo)}</h3>
-        <span class="chip">${esc(r.nivel)}</span>
+function corpoCalc(aba){
+  if (aba === "zomboid") return `
+    <div class="card">
+      <div class="row" style="justify-content:space-between;align-items:baseline">
+        <span class="txt">Dias que quer aguentar</span><span class="big" id="zval">30</span>
       </div>
-      <p style="margin:6px 0 0;color:var(--ink2);font-size:14px">${esc(r.resumo)}</p>
-      <div class="meta" style="margin-top:8px"><span>${esc(r.tempo)}</span><span>${r.passos.length} passos</span></div>
-    </div></a>`).join("")}
-  <div class="callout warn">Monte uma receita por vez e teste por 5 ciclos antes de partir para a próxima.</div>`;
+      <input class="slider" type="range" min="1" max="365" value="30" id="zdias">
+    </div>
+    <div class="card"><h3 style="margin:0 0 8px;font-size:16px">Água</h3><div class="kv" id="zAgua"></div></div>
+    <div class="card"><h3 style="margin:0 0 8px;font-size:16px">Comida</h3><div class="kv" id="zComida"></div></div>
+    <div class="card"><h3 style="margin:0 0 8px;font-size:16px">Base e inverno</h3><div class="kv" id="zBase"></div></div>
+    <div class="callout">Regra prática: 2 litros de água e 3 refeições por dia. Bandagem trocada a cada 3 dias. No inverno, 2 toras de lenha por dia e o gerador queima cerca de 1 garrafa de combustível por dia.</div>`;
+
+  if (aba === "banished") return `
+    <div class="card">
+      <div class="row" style="justify-content:space-between;align-items:baseline">
+        <span class="txt">Moradores na vila</span><span class="big" id="bval">60</span>
+      </div>
+      <input class="slider" type="range" min="10" max="300" step="5" value="60" id="bpop">
+    </div>
+    <div class="card"><h3 style="margin:0 0 8px;font-size:16px">Comida</h3><div class="kv" id="bComida"></div></div>
+    <div class="card"><h3 style="margin:0 0 8px;font-size:16px">Casas e trabalho</h3><div class="kv" id="bCasas"></div></div>
+    <div class="card"><h3 style="margin:0 0 8px;font-size:16px">Produção</h3><div class="kv" id="bProd"></div></div>
+    <div class="callout">Regra prática: 100 de comida por morador por ano. Casa abriga até 5 pessoas. Um campo de cultivo alimenta cerca de 15 pessoas. Um lenhador abastece cerca de 20 casas.</div>`;
+
+  if (aba === "sims4") return `
+    <div class="card">
+      <div class="row" style="justify-content:space-between;align-items:baseline">
+        <span class="txt">Dinheiro na conta</span><span class="big" id="sval">2.000</span>
+      </div>
+      <input class="slider" type="range" min="0" max="200000" step="500" value="2000" id="sdin">
+    </div>
+    <div class="card"><h3 style="margin:0 0 8px;font-size:16px">Lixo ao Luxo: quanto falta</h3><div class="kv" id="sMetas"></div></div>
+    <div class="card">
+      <div class="row" style="justify-content:space-between;align-items:baseline">
+        <span class="txt">Geração atual</span><span class="big" id="sger">1</span>
+      </div>
+      <input class="slider" type="range" min="1" max="10" value="1" id="sgeracao">
+    </div>
+    <div class="card"><h3 style="margin:0 0 8px;font-size:16px">Legado: quanto falta</h3><div class="kv" id="sLegado"></div></div>
+    <div class="callout">Metas do Lixo ao Luxo: 5 mil (barraca), 10 mil (primeira casa), 50 mil (casa boa), 100 mil (mansão).</div>`;
+
+  return `
+    <div class="card">
+      <div class="row" style="justify-content:space-between;align-items:baseline">
+        <span class="txt">Duplicantes</span><span class="big" id="ndupes">6</span>
+      </div>
+      <input class="slider" type="range" min="1" max="24" value="6" id="sliderDupes">
+    </div>
+    <div class="card"><h3 style="margin:0 0 8px;font-size:16px">Oxigênio</h3><div class="kv" id="outO2"></div></div>
+    <div class="card"><h3 style="margin:0 0 8px;font-size:16px">Água</h3><div class="kv" id="outAgua"></div></div>
+    <div class="card"><h3 style="margin:0 0 8px;font-size:16px">Comida</h3><div class="kv" id="outComida"></div></div>
+    <div class="card"><h3 style="margin:0 0 8px;font-size:16px">Outros</h3><div class="kv" id="outOutros"></div></div>
+    <div class="callout">Conta base: duplicante = 100 g/s de O2 e 1.000 kcal/ciclo. Eletrolisador = 888 g/s de O2 com 1.000 g/s de água. Ciclo = 600 s.</div>`;
 }
 
-function viewReceita(id){
-  const r = RECEITAS.find(x => x.id === id);
-  if (!r) return viewReceitas();
+function atualizarONI(n){
+  const o2 = n*100, eletro = Math.ceil(o2/888), algas = Math.ceil(o2/500);
+  const aguaO2 = n*100/888*1000, aguaCiclo = aguaO2*600/1000;
+  document.getElementById("outO2").innerHTML = `<span>Consumo total</span><span>${o2} g/s</span><span>Eletrolisadores</span><span>${eletro}</span><span>Difusores de alga</span><span>${algas}</span>`;
+  document.getElementById("outAgua").innerHTML = `<span>Para o oxigênio</span><span>${aguaCiclo.toFixed(0)} kg/ciclo</span><span>Banheiro</span><span>${n*5} kg/ciclo</span><span>Total aproximado</span><span>${(aguaCiclo+n*5).toFixed(0)} kg/ciclo</span>`;
+  document.getElementById("outComida").innerHTML = `<span>Consumo</span><span>${n*1000} kcal/ciclo</span><span>Mealwood</span><span>${n*5} plantas</span><span>Bristle Blossom</span><span>${n*4} plantas</span>`;
+  document.getElementById("outOutros").innerHTML = `<span>CO2 produzido</span><span>${n*2} g/s</span><span>Camas</span><span>${n}</span><span>Lavatórios</span><span>${Math.max(1,Math.ceil(n/4))}</span>`;
+}
+
+function atualizarZ(d){
+  const agua = d*2, refeicoes = d*3, latas = Math.ceil(refeicoes*1.0);
+  document.getElementById("zAgua").innerHTML = `<span>Água total</span><span>${agua} litros</span><span>Garrafas de 1 L</span><span>${agua}</span><span>Barril de chuva (200 L)</span><span>${Math.ceil(agua/200)}</span>`;
+  document.getElementById("zComida").innerHTML = `<span>Refeições</span><span>${refeicoes}</span><span>Latas (1 refeição cada)</span><span>${latas}</span><span>Sacos de semente</span><span>${Math.max(1,Math.ceil(d/60))}</span>`;
+  document.getElementById("zBase").innerHTML = `<span>Bandagens</span><span>${Math.ceil(d/3)}</span><span>Lenha (inverno)</span><span>${d*2}</span><span>Combustível do gerador</span><span>${d} garrafas</span>`;
+}
+
+function atualizarB(p){
+  const comida = p*100, casas = Math.ceil(p/5), campos = Math.ceil(p/15);
+  document.getElementById("bComida").innerHTML = `<span>Comida por ano</span><span>${comida}</span><span>Estoque de 2 anos</span><span>${comida*2}</span><span>Celeiros (5.000 un)</span><span>${Math.max(1,Math.ceil(comida*2/5000))}</span>`;
+  document.getElementById("bCasas").innerHTML = `<span>Casas</span><span>${casas}</span><span>Lenhadores</span><span>${Math.max(1,Math.ceil(casas/20))}</span><span>Poços</span><span>${Math.max(1,Math.ceil(p/50))}</span>`;
+  document.getElementById("bProd").innerHTML = `<span>Campos de cultivo</span><span>${campos}</span><span>Cabana de coleta</span><span>${Math.max(1,Math.ceil(p/30))}</span><span>Cabana de caça</span><span>${Math.max(1,Math.ceil(p/25))}</span><span>Escolas</span><span>${Math.max(1,Math.ceil(p/40))}</span>`;
+}
+
+function atualizarS(din, ger){
+  const metas = [[5000,"Barraca"],[10000,"Primeira casa"],[50000,"Casa boa"],[100000,"Mansão"]];
+  document.getElementById("sMetas").innerHTML = metas.map(([m,nome]) =>
+    `<span>${nome} (${m.toLocaleString("pt-BR")})</span><span>${din >= m ? "chegou ✓" : "faltam " + (m-din).toLocaleString("pt-BR")}</span>`).join("");
+  document.getElementById("sLegado").innerHTML = `<span>Gerações que faltam</span><span>${10-ger}</span><span>Já jogou</span><span>${ger} de 10</span>`;
+}
+
+function viewProgresso(){
+  const g = progGeral();
   return `
   <div class="tp-head">
-    <div class="eyebrow">Receita · ${esc(r.nivel)}</div>
-    <h1>${esc(r.titulo)}</h1>
-    <div class="sub">${esc(r.resumo)}</div>
+    <div class="eyebrow">Seu avanço</div>
+    <h1>Progresso</h1>
+    <div class="sub">${g.f} de ${g.t} tarefas concluídas (${g.pct}%).</div>
   </div>
-  <div class="card">
-    <ol class="steps">${r.passos.map(p => `<li>${esc(p)}</li>`).join("")}</ol>
+  ${GAMES.map(x => { const p = progJogo(x); return `
+    <a href="#/jogo/${x.id}"><div class="card" style="padding:14px 16px">
+      <div class="row" style="justify-content:space-between">
+        <b style="font-family:Georgia,serif;font-size:16px">${x.emoji} ${esc(x.nome)}</b>
+        <span style="color:var(--ink2);font-size:13px">${p.f}/${p.t}</span>
+      </div>
+      <div class="bar"><i style="width:${p.pct}%"></i></div>
+      <div class="meta"><span>${x.secoes.length} seções</span><span>${p.pct}%</span></div>
+    </div></a>`; }).join("")}
+  <div class="row" style="margin-top:16px">
+    <button class="btn" id="limpar">Apagar todo o progresso</button>
   </div>
-  <div class="callout"><b>Dica:</b> ${esc(r.dica)}</div>
-  <div class="row"><a class="btn" href="#/receitas">← Todas as receitas</a><a class="btn ghost" href="#/calc">Calculadora</a></div>`;
+  <div class="callout warn">O progresso fica só neste aparelho (não vai para a nuvem).</div>`;
 }
 
-function viewErros(){
-  return `
-  <div class="tp-head">
-    <div class="eyebrow">Aprenda pelo caminho curto</div>
-    <h1>Erros que matam a colônia</h1>
-    <div class="sub">Quase toda base perdida caiu em um destes doze.</div>
-  </div>
-  ${ERROS.map(([t,d,tipo]) => `<div class="callout ${tipo === "danger" ? "danger" : "warn"}"><b>${esc(t)}</b><br>${esc(d)}</div>`).join("")}
-  <div class="callout">Se a colônia está afundando, volte uma fase: oxigênio, comida, água, temperatura. Sempre nessa ordem.</div>`;
-}
-
-function viewGlossario(){
-  return `
-  <div class="tp-head">
-    <div class="eyebrow">Termos do jogo</div>
-    <h1>Glossário</h1>
-    <div class="sub">${GLOSSARIO.length} termos em português, com o número que importa.</div>
-  </div>
-  <div class="card">
-    ${GLOSSARIO.slice().sort((a,b) => a[0].localeCompare(b[0],"pt-BR")).map(([t,d]) => `
-      <div style="padding:10px 0;border-bottom:1px dashed var(--line)">
-        <b style="font-family:Georgia,serif;font-size:16px">${esc(t)}</b>
-        <div style="color:var(--ink2);font-size:14px;margin-top:2px">${esc(d)}</div>
-      </div>`).join("")}
-  </div>`;
-}
-
-/* ================= router ================= */
+/* ============ router ============ */
 const app = document.getElementById("app");
+const abertas = new Set();
 function render(){
   const h = location.hash.replace(/^#\/?/, "");
   const partes = h.split("/");
   const rota = partes[0] || "home";
-  if (rota === "fase") app.innerHTML = viewFase(partes[1]);
+  if (rota === "jogo") app.innerHTML = viewJogo(partes[1]);
+  else if (rota === "busca") app.innerHTML = viewBusca();
   else if (rota === "calc") app.innerHTML = viewCalc();
-  else if (rota === "receitas") app.innerHTML = viewReceitas();
-  else if (rota === "receita") app.innerHTML = viewReceita(partes[1]);
-  else if (rota === "erros") app.innerHTML = viewErros();
-  else if (rota === "glossario") app.innerHTML = viewGlossario();
+  else if (rota === "progresso") app.innerHTML = viewProgresso();
   else app.innerHTML = viewHome();
 
   document.querySelectorAll(".nav-in a").forEach(a => {
     const r = a.dataset.rota;
-    a.classList.toggle("on", r === rota || (r === "receitas" && rota === "receita") || (r === "home" && rota === "fase"));
+    a.classList.toggle("on", r === rota || (r === "home" && rota === "jogo"));
   });
   window.scrollTo(0,0);
   ligar();
 }
 function ligar(){
-  document.querySelectorAll(".chk[data-fase]").forEach(el => {
+  document.querySelectorAll(".sec-card").forEach(card => {
+    if (abertas.has(card.dataset.sec)) card.classList.add("open");
+  });
+  document.querySelectorAll("[data-toggle]").forEach(el => {
     el.addEventListener("click", () => {
-      const k = el.dataset.fase + ":" + el.dataset.i;
+      const card = el.closest(".sec-card");
+      card.classList.toggle("open");
+      if (card.classList.contains("open")) abertas.add(card.dataset.sec); else abertas.delete(card.dataset.sec);
+    });
+  });
+  document.querySelectorAll(".chk[data-g]").forEach(el => {
+    el.addEventListener("click", e => {
+      e.stopPropagation();
+      const k = el.dataset.g + "/" + el.dataset.s + "/" + el.dataset.i;
       S.feitos[k] = !S.feitos[k];
       el.classList.toggle("on", !!S.feitos[k]);
       salvar();
-      const f = FASES.find(x => x.id === el.dataset.fase);
-      const p = progressoFase(f);
-      const barra = document.querySelector(".bar i");
-      if (barra) barra.style.width = p.pct + "%";
-      const meta = document.querySelector(".meta");
-      if (meta) meta.innerHTML = `<span>${p.feitos} de ${p.total} concluídos</span><span>${p.pct}%</span>`;
-      if (p.pct === 100) toast("Fase concluída! Pode seguir.");
+      const card = el.closest(".sec-card");
+      if (card) {
+        const g = GAMES.find(x => x.id === el.dataset.g);
+        const s = g.secoes.find(x => x.id === el.dataset.s);
+        const feitos = s.itens.filter((_,i) => S.feitos[chave(g,s,i)]).length;
+        const pct = Math.round(feitos/s.itens.length*100);
+        const barra = card.querySelector(".sec-head .bar i");
+        if (barra) barra.style.width = pct + "%";
+        const meta = card.querySelector(".sec-head .meta");
+        if (meta) meta.innerHTML = `<span>${feitos}/${s.itens.length}</span><span>${pct}%</span>`;
+        if (pct === 100) toast("Seção concluída! 🎉");
+      }
     });
   });
-  document.querySelectorAll(".chk[data-sust]").forEach(el => {
-    el.addEventListener("click", () => {
-      const i = el.dataset.sust;
-      S.sust[i] = !S.sust[i];
-      el.classList.toggle("on", !!S.sust[i]);
-      salvar();
-      if (progressoSust().pct === 100) toast("Colônia sustentável! 🎉");
-    });
+  document.querySelectorAll("[data-aba]").forEach(b => {
+    b.addEventListener("click", () => { S.aba = b.dataset.aba; salvar(); render(); });
   });
   const sl = document.getElementById("sliderDupes");
   if (sl) {
-    atualizarCalc(Number(sl.value));
+    atualizarONI(Number(sl.value));
     sl.addEventListener("input", () => {
       document.getElementById("ndupes").textContent = sl.value;
-      atualizarCalc(Number(sl.value));
+      atualizarONI(Number(sl.value));
     });
   }
+  const zd = document.getElementById("zdias");
+  if (zd) {
+    atualizarZ(Number(zd.value));
+    zd.addEventListener("input", () => {
+      document.getElementById("zval").textContent = zd.value;
+      atualizarZ(Number(zd.value));
+    });
+  }
+  const bp = document.getElementById("bpop");
+  if (bp) {
+    atualizarB(Number(bp.value));
+    bp.addEventListener("input", () => {
+      document.getElementById("bval").textContent = bp.value;
+      atualizarB(Number(bp.value));
+    });
+  }
+  const sd = document.getElementById("sdin");
+  if (sd) {
+    const sg = document.getElementById("sgeracao");
+    const ler = () => atualizarS(Number(sd.value), Number(sg.value));
+    ler();
+    sd.addEventListener("input", () => { document.getElementById("sval").textContent = Number(sd.value).toLocaleString("pt-BR"); ler(); });
+    sg.addEventListener("input", () => { document.getElementById("sger").textContent = sg.value; ler(); });
+  }
+  const q = document.getElementById("q");
+  if (q) {
+    const res = document.getElementById("res");
+    res.innerHTML = buscar("");
+    q.addEventListener("input", () => { res.innerHTML = buscar(q.value); });
+    q.focus();
+  }
+  const limpar = document.getElementById("limpar");
+  if (limpar) limpar.addEventListener("click", () => {
+    if (confirm("Apagar todo o progresso marcado?")) { S.feitos = {}; salvar(); toast("Progresso apagado"); render(); }
+  });
 }
 document.getElementById("tema").addEventListener("click", () => {
   S.tema = S.tema === "dark" ? "light" : "dark";
